@@ -204,9 +204,12 @@ In student training, I have supervised undergraduate and graduate students who w
 
 <div class="pub-copy"><div class="pub-journal">IET Intelligent Transport Systems · 2026</div><h3 class="pub-title"><span class="pub-new" data-new-until="2027-07-03" aria-label="New publication"><span aria-hidden="true">🔥</span> NEW</span><a href="https://doi.org/10.1049/itr2.70271">AID-VLM: The Vision-Language Model for Traffic Incident Understanding</a></h3><div class="pub-authors">Shuai Zhu, Yuchuan Du, <strong>Yishun Li</strong>*, Chenglong Liu, Jun Wan, Difei Wu</div><div class="pub-notes"></div></div>
 </article>
+<article class="pub-a-card pub-text" id="publication-city-logistics">
+<div class="pub-copy"><div class="pub-journal">IEEE Transactions on Intelligent Transportation Systems · 2026</div><h3 class="pub-title"><a href="https://doi.org/10.1109/TITS.2025.3629112">City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles</a></h3><div class="pub-authors">Chenglong Liu, Hanlin Yang, Difei Wu, <strong>Yishun Li</strong>*, Yuchuan Du</div></div>
+</article>
 <article class="pub-a-card" id="publication-full-section">
-<figure><a href="https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png" class="pub-figure figure-zoom" aria-label="Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration"><img src="https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png" alt="图 1 · 点云配准与车辙分割 / Fig. 1 · Point-cloud registration and rutting segmentation" loading="lazy"></a><figcaption><a href="https://www.mdpi.com/2076-3417/15/20/11283#fig_body_display_applsci-15-11283-f001"><span class="i18n-zh">图 1 · 点云配准与车辙分割</span><span class="i18n-en">Fig. 1 · Point-cloud registration and rutting segmentation</span></a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure>
-<div class="pub-copy"><div class="pub-journal">Applied Sciences · 2025</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app152011283">Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration</a></h3><div class="pub-authors">Huayong Zhu, <strong>Yishun Li</strong>*, Feng Li, Difei Wu, Yuchuan Du, Ziyue Gao</div><div class="pub-notes"></div></div>
+<figure itemscope itemtype="https://schema.org/ImageObject"><meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/"><meta itemprop="creditText" content="Zhu, Li, Li, Wu, Du and Gao (2025), Figure 1."><meta itemprop="isBasedOn" content="https://www.mdpi.com/2076-3417/15/20/11283#fig_body_display_applsci-15-11283-f001"><a href="https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png" class="pub-figure figure-zoom" aria-label="Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration"><img src="https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png" alt="图 1 · 点云配准与车辙分割 / Fig. 1 · Point-cloud registration and rutting segmentation" loading="lazy"></a></figure>
+<div class="pub-copy"><div class="pub-journal">Applied Sciences · 2025</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app152011283">Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration</a></h3><div class="pub-authors">Huayong Zhu, <strong>Yishun Li</strong>*, Feng Li, Difei Wu, Yuchuan Du, Ziyue Gao</div></div>
 </article>
 <article class="pub-a-card pub-text" id="publication-unsupervised-rut">
 
@@ -217,8 +220,11 @@ In student training, I have supervised undergraduate and graduate students who w
 <div class="pub-copy"><div class="pub-journal">Automation in Construction · 2025</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2025.106380">Aggregate-level 3D analysis of asphalt pavement deterioration using laser scanning and vision transformer</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Zihang Weng, Difei Wu, Yuchuan Du</div><div class="pub-notes">SCI Q1 (IF≈10) · <a href="https://scholar.google.com/">Citations: 26</a></div></div>
 </article>
 <article class="pub-a-card" id="publication-test-time">
-<figure><a href="https://mdpi-res.com/applsci/applsci-14-11974/article_deploy/html/images/applsci-14-11974-g003.png" class="pub-figure figure-zoom" aria-label="Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection"><img src="https://mdpi-res.com/applsci/applsci-14-11974/article_deploy/html/images/applsci-14-11974-g003.png" alt="图 3 · 测试时自适应检测框架 / Fig. 3 · Test-time adaptive detection framework" loading="lazy"></a><figcaption><a href="https://www.mdpi.com/2076-3417/14/24/11974"><span class="i18n-zh">图 3 · 测试时自适应检测框架</span><span class="i18n-en">Fig. 3 · Test-time adaptive detection framework</span></a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption></figure>
-<div class="pub-copy"><div class="pub-journal">Applied Sciences · 2024</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app142411974">Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection</a></h3><div class="pub-authors">Yushuo Hou, <strong>Yishun Li</strong>*, Mengyun Du, Lunpeng Li, Difei Wu, Jiang Yu</div><div class="pub-notes"></div></div>
+<figure><a href="/images/papers/tta-2024-method.webp" class="pub-figure figure-zoom" aria-label="Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection"><img src="/images/papers/tta-2024-method.webp" alt="Test-time adaptation schematic: viewpoint transformation, foreground focus and adaptive normalization" loading="lazy"></a></figure>
+<div class="pub-copy"><div class="pub-journal">Applied Sciences · 2024</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app142411974">Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection</a></h3><div class="pub-authors">Yushuo Hou, <strong>Yishun Li</strong>*, Mengyun Du, Lunpeng Li, Difei Wu, Jiang Yu</div></div>
+</article>
+<article class="pub-a-card pub-text" id="publication-digital-sand-patch">
+<div class="pub-copy"><div class="pub-journal">Measurement · 2024</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.measurement.2024.115139">Digital sand patch: Using laser scanning and discrete element simulation for rapider pavement texture depth measurement</a></h3><div class="pub-authors">Lunpeng Li, <strong>Yishun Li</strong>*, Yuchuan Du, Chenglong Liu, Difei Wu</div></div>
 </article>
 <article class="pub-a-card pub-text" id="publication-cross-scene">
 
@@ -253,10 +259,8 @@ In student training, I have supervised undergraduate and graduate students who w
 | 2026 | <span class="pub-new" data-new-until="2027-04-29" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 6th |
 | 2026 | <span class="pub-new" data-new-until="2027-02-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 4th |
 | 2026 | <span class="pub-new" data-new-until="2027-01-10" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 4th |
-| 2026 | City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles | *IEEE TITS* | 4th, **Corr.\*** |
 | 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 8th |
 | 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 4th |
-| 2024 | Digital sand patch: laser scanning and DEM simulation | *Measurement* | 2nd, **Corr.\*** |
 | 2023 | Effective pavement skid resistance measurement | *CACAIE* | 4th |
 | 2023 | Traffic bottlenecks in long freeway tunnels | *TUST* (Q1) | 4th |
 | 2021 | Large-scale pavement roughness with crowdsourced data (semi-supervised) | *TRC* (Q1) | 3rd |
@@ -273,10 +277,8 @@ In student training, I have supervised undergraduate and graduate students who w
 | 2026 | <span class="pub-new" data-new-until="2027-04-29" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 第6作者 |
 | 2026 | <span class="pub-new" data-new-until="2027-02-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 第4作者 |
 | 2026 | <span class="pub-new" data-new-until="2027-01-10" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 第4作者 |
-| 2026 | City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles | *IEEE TITS* | 第4作者，**通讯\*** |
 | 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 第8作者 |
 | 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 第4作者 |
-| 2024 | Digital sand patch: laser scanning and DEM simulation | *Measurement* | 第2作者，**通讯\*** |
 | 2023 | Effective pavement skid resistance measurement | *CACAIE* | 第4作者 |
 | 2023 | Traffic bottlenecks in long freeway tunnels | *TUST* (Q1) | 第4作者 |
 | 2021 | Large-scale pavement roughness with crowdsourced data (semi-supervised) | *TRC* (Q1) | 第3作者 |
@@ -299,7 +301,7 @@ In student training, I have supervised undergraduate and graduate students who w
 <h1 id="-awards--honors">🏅 <span class="i18n-en">Awards &amp; Honors</span><span class="i18n-zh">奖项与荣誉</span></h1>
 
 
-<dialog id="paper-figure" aria-label="Original figure"><button type="button" id="paper-figure-close">关闭 / Close</button><img alt=""></dialog>
+<dialog id="paper-figure" aria-label="Paper figure"><button type="button" id="paper-figure-close">关闭 / Close</button><img alt=""></dialog>
 <script>
 (function () {
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
