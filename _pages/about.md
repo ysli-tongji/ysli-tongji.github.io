@@ -73,14 +73,14 @@ In student training, I have supervised undergraduate and graduate students who w
   <article class="news-card">
     <div class="news-card__meta">
       <span class="news-card__date">2026</span>
-      <span class="news-card__tag">ACL 2026</span>
+      <span class="news-card__tag">Findings of ACL 2026</span>
     </div>
-    <h2>UniCMs accepted by ACL 2026</h2>
+    <h2>UniCM published in Findings of ACL 2026</h2>
     <p>
-      Our collaborative paper <strong>"UniCMs: A Unified Consistency Model For Efficient Multimodal Generation and Understanding"</strong> has been accepted by <strong>ACL 2026</strong>. Developed with collaborators including <strong>Prof. Zhijie Deng</strong> from Shanghai Jiao Tong University, the work proposes a unified consistency-model framework for both multimodal generation and understanding, enabling efficient text-to-image and image-to-text modeling with substantially reduced sampling cost.
+      Our collaborative paper <strong>"UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding"</strong> was published in <strong>Findings of ACL 2026</strong>. Developed with collaborators including <strong>Prof. Zhijie Deng</strong> from Shanghai Jiao Tong University, the work proposes a unified consistency-model framework for both multimodal generation and understanding, enabling efficient text-to-image and image-to-text modeling with substantially reduced sampling cost.
     </p>
     <div class="news-card__links">
-      <a href="https://arxiv.org/abs/2502.05415">arXiv</a>
+      <a href="https://aclanthology.org/2026.findings-acl.906/">ACL Anthology</a>
     </div>
   </article>
 </div>
@@ -118,14 +118,14 @@ In student training, I have supervised undergraduate and graduate students who w
   <article class="news-card">
     <div class="news-card__meta">
       <span class="news-card__date">2026</span>
-      <span class="news-card__tag">ACL 2026</span>
+      <span class="news-card__tag">Findings of ACL 2026</span>
     </div>
-    <h2>合作论文 UniCMs 被 ACL 2026 接收</h2>
+    <h2>合作论文 UniCM 发表于 Findings of ACL 2026</h2>
     <p>
-      合作论文<strong>《UniCMs: A Unified Consistency Model For Efficient Multimodal Generation and Understanding》</strong>被 <strong>ACL 2026</strong> 接收。该工作与上海交通大学<strong>邓志杰</strong>老师等合作者共同完成，提出面向多模态生成与理解的一致性模型统一框架，在文本生成图像、图像生成文本等任务中兼顾生成质量与推理效率，显著降低采样开销。
+      合作论文<strong>《UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding》</strong>发表于 <strong>Findings of ACL 2026</strong>。该工作与上海交通大学<strong>邓志杰</strong>老师等合作者共同完成，提出面向多模态生成与理解的一致性模型统一框架，在文本生成图像、图像生成文本等任务中兼顾生成质量与推理效率，显著降低采样开销。
     </p>
     <div class="news-card__links">
-      <a href="https://arxiv.org/abs/2502.05415">arXiv</a>
+      <a href="https://aclanthology.org/2026.findings-acl.906/">ACL Anthology</a>
     </div>
   </article>
 </div>
@@ -156,12 +156,62 @@ In student training, I have supervised undergraduate and graduate students who w
 *\* = 通讯作者；† = 共同第一作者。完整列表见 [Google Scholar](https://scholar.google.com/citations?user=LcK-Ic0AAAAJ)。*
 </div>
 
-<div class='paper-box'>
+<style>
+.page__content .paper-box--selected .paper-box--text-only .paper-box-text {width:100%;max-width:100%;padding-left:0}
+.page__content .paper-box--selected .paper-box--text-only .paper-box-text p {margin:0 0 .44em}
+.page__content .paper-box--selected .paper-box--text-only .paper-box-text p:last-child {margin-bottom:0}
+.page__content .paper-box--selected .paper-venue {display:inline-block;margin-bottom:.42em;padding:.14em .60em;border-radius:6px;color:#145091;background:#edf4ff;font:600 .82em/1.5 "Source Sans 3",sans-serif}
+</style>
 
-## <span class="i18n-en">Selected First / Corresponding Author Papers</span><span class="i18n-zh">第一/通讯作者精选论文</span>
+<h2 id="selected-first-corresponding"><span class="i18n-en">Selected First / Corresponding Author Papers</span><span class="i18n-zh">第一/通讯作者精选论文</span></h2>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AutoCon 2025</div><img src='images/papers/autcon2025_rutting.png' alt="sym" width="100%"></div></div>
+<div class='paper-box paper-box--selected'>
+
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text">
+<span class="paper-venue">CBM · 2026</span>
+<p><strong>Spectral-texture coupled deep learning framework for pavement skid resistance assessment using hyperspectral imagery</strong></p>
+<p><strong>Yishun Li</strong>, Zihang Weng, Chenglong Liu, Lunpeng Li, Yuchuan Du</p>
+<p><em>Construction and Building Materials</em>, 2026 &nbsp; <a href="https://doi.org/10.1016/j.conbuildmat.2026.147434">DOI ↗</a></p>
+</div>
+</div>
+
+
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text">
+<span class="paper-venue">IJPE · 2026</span>
+<p><strong>Optimising routine road maintenance through spatio-temporal deep graph clustering of pavement distress</strong></p>
+<p>Yuchuan Du, Shuai Zhu, <strong>Yishun Li</strong>*, Chenglong Liu, Difei Wu, Qian Gao</p>
+<p><em>International Journal of Pavement Engineering</em>, 2026 &nbsp; <a href="https://doi.org/10.1080/10298436.2026.2718480">DOI ↗</a></p>
+</div>
+</div>
+
+
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text">
+<span class="paper-venue">IET ITS · 2026</span>
+<p><strong>AID-VLM: The Vision-Language Model for Traffic Incident Understanding</strong></p>
+<p>Shuai Zhu, Yuchuan Du, <strong>Yishun Li</strong>*, Chenglong Liu, Jun Wan, Difei Wu</p>
+<p><em>IET Intelligent Transport Systems</em>, 2026 &nbsp; <a href="https://doi.org/10.1049/itr2.70271">DOI ↗</a></p>
+</div>
+</div>
+
+
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text">
+<span class="paper-venue">Applied Sciences · 2025</span>
+<p><strong>Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration</strong></p>
+<p>Huayong Zhu, <strong>Yishun Li</strong>*, Feng Li, Difei Wu, Yuchuan Du, Ziyue Gao</p>
+<p><em>Applied Sciences</em>, 2025 &nbsp; <a href="https://doi.org/10.3390/app152011283">DOI ↗</a></p>
+</div>
+</div>
+
+
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">AutoCon 2025</span>
+
 
 **Unsupervised pavement rutting detection using structured light and area-based deep learning**
 
@@ -174,10 +224,12 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AutoCon 2025</div><img src='images/papers/autcon2025_aggregate.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">AutoCon 2025</span>
+
 
 **Aggregate-level 3D analysis of asphalt pavement deterioration using laser scanning and vision transformer**
 
@@ -191,16 +243,29 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CACAIE 2022 ⭐ ESI</div><img src='images/papers/cacaie2022_cross.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
+<div class="paper-box-text">
+<span class="paper-venue">Applied Sciences · 2024</span>
+<p><strong>Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection</strong></p>
+<p>Yushuo Hou, <strong>Yishun Li</strong>*, Mengyun Du, Lunpeng Li, Difei Wu, Jiang Yu</p>
+<p><em>Applied Sciences</em>, 2024 &nbsp; <a href="https://doi.org/10.3390/app142411974">DOI ↗</a></p>
+</div>
+</div>
+
+
+
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">CACAIE 2021 ⭐ ESI</span>
+
 
 **Cross-scene pavement distress detection by a novel transfer learning framework**
 
 **Yishun Li**, Pengyu Che, Chenglong Liu, Difei Wu, Yuchuan Du
 
-*Computer-Aided Civil and Infrastructure Engineering*, 2022 &nbsp; **SCI Q1 (IF≈11)**
+*Computer-Aided Civil and Infrastructure Engineering*, 2021 &nbsp; **SCI Q1 (IF≈11)**
 
 [![DOI](https://img.shields.io/badge/DOI-10.1111/mice.12674-blue)](https://doi.org/10.1111/mice.12674)
 [![Citations](https://img.shields.io/badge/Citations-125%2B-yellow)](https://scholar.google.com/)
@@ -211,10 +276,12 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AutoCon 2022</div><img src='images/papers/autcon2022_gpr.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">AutoCon 2022</span>
+
 
 **Deep learning-based pavement subsurface distress detection via ground penetrating radar data**
 
@@ -228,16 +295,18 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TITS 2023</div><img src='images/papers/tits2023_contrack.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">IEEE TITS 2022</span>
+
 
 **ConTrack Distress Dataset: A Continuous Observation for Pavement Deterioration Spatio-Temporal Analysis**
 
 **Yishun Li**, Chenglong Liu, Qian Gao, Difei Wu, Feng Li, Yuchuan Du
 
-*IEEE Transactions on Intelligent Transportation Systems*, 2023 &nbsp; **SCI Q1 (IF≈9)**
+*IEEE Transactions on Intelligent Transportation Systems*, 2022 &nbsp; **SCI Q1 (IF≈9)**
 
 [![DOI](https://img.shields.io/badge/DOI-10.1109/tits.2022.3201968-blue)](https://doi.org/10.1109/tits.2022.3201968)
 [![Citations](https://img.shields.io/badge/Citations-24-green)](https://scholar.google.com/)
@@ -245,10 +314,12 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JTEP-B 2021</div><img src='images/papers/jtepb2021_roadid.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">JTEP-B 2021</span>
+
 
 **RoadID: A Dedicated Deep Convolutional Neural Network for Multipavement Distress Detection**
 
@@ -262,10 +333,12 @@ In student training, I have supervised undergraduate and graduate students who w
 </div>
 </div>
 
----
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJPE 2020</div><img src='images/papers/ijpe2020_comfort.png' alt="sym" width="100%"></div></div>
+<div class="paper-box paper-box--text-only">
 <div class='paper-box-text' markdown="1">
+
+<span class="paper-venue">IJPE 2020</span>
+
 
 **A novel evaluation method for pavement distress based on impact of ride comfort**
 
@@ -277,7 +350,6 @@ In student training, I have supervised undergraduate and graduate students who w
 
 </div>
 </div>
-
 </div>
 
 ## <span class="i18n-en">Selected Collaborative Papers</span><span class="i18n-zh">合作论文精选</span>
@@ -286,7 +358,13 @@ In student training, I have supervised undergraduate and graduate students who w
 
 | Year | Title | Journal | Role |
 |------|-------|---------|------|
+| 2027 | [Robust trajectory tracking for low-altitude logistics UAVs under spatiotemporal disturbances: A decoupled representation reinforcement learning approach](https://doi.org/10.1016/j.trc.2026.106104) | *Transportation Research Part C: Emerging Technologies* | 4th |
+| 2026 | [UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding](https://doi.org/10.18653/v1/2026.findings-acl.906) | *Findings of ACL 2026* | 4th |
+| 2026 | [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 6th |
+| 2026 | [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 4th |
+| 2026 | [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 4th |
 | 2026 | City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles | *IEEE TITS* | 4th, **Corr.\*** |
+| 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 8th |
 | 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 4th |
 | 2024 | Digital sand patch: laser scanning and DEM simulation | *Measurement* | 2nd, **Corr.\*** |
 | 2023 | Effective pavement skid resistance measurement | *CACAIE* | 4th |
@@ -300,7 +378,13 @@ In student training, I have supervised undergraduate and graduate students who w
 
 | 年份 | 题目 | 期刊 | 角色 |
 |------|-------|---------|------|
+| 2027 | [Robust trajectory tracking for low-altitude logistics UAVs under spatiotemporal disturbances: A decoupled representation reinforcement learning approach](https://doi.org/10.1016/j.trc.2026.106104) | *Transportation Research Part C: Emerging Technologies* | 第4作者 |
+| 2026 | [UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding](https://doi.org/10.18653/v1/2026.findings-acl.906) | *Findings of ACL 2026* | 第4作者 |
+| 2026 | [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 第6作者 |
+| 2026 | [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 第4作者 |
+| 2026 | [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 第4作者 |
 | 2026 | City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles | *IEEE TITS* | 第4作者，**通讯\*** |
+| 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 第8作者 |
 | 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 第4作者 |
 | 2024 | Digital sand patch: laser scanning and DEM simulation | *Measurement* | 第2作者，**通讯\*** |
 | 2023 | Effective pavement skid resistance measurement | *CACAIE* | 第4作者 |
@@ -330,26 +414,30 @@ In student training, I have supervised undergraduate and graduate students who w
 
 | Year | Award | Level | Organization | Role |
 |------|-------|-------|--------------|------|
-| 2024 | China Highway Association S&T Progress Award | **First Prize** | 中国公路学会 | Participant (R006) |
-| 2024 | China Highway Association S&T Progress Award | **Second Prize** | 中国公路学会 | Participant (R005) |
-| 2025 | China ITS Association S&T Progress Award | **Second Prize** | 中国智能交通协会 | **3rd contributor** |
-| 2020 | Shanghai Municipal Science and Technology Progress Award | **First Prize** | 上海市人民政府 | Participant (R13) |
-| 2020 | China CIIF Innovation Leading Award | — | 中国国际工业博览会 | Participant |
-| 2019 | China Industry-University-Research Cooperation Innovation Award | Second Prize | 中国产学研合作促进会 | 9th contributor |
-| 2020 | China Invention Association Innovation Award | **Gold Award** | 中国发明协会 | Participant |
+| 2025 | Shaanxi Provincial Science and Technology Progress Award<br><small>Key Technologies and Applications for Smart Operation and Maintenance of Municipal Road Infrastructure</small> | **Second Prize** | 中共陕西省委、陕西省人民政府 | 5th Contributor |
+| 2025 | China Highway Construction Industry Association Science and Technology Progress Award<br><small>Research and Application of an Integrated Digital Technology Suite for Rural Road Maintenance and Management</small> | **Special Prize** | 中国公路建设行业协会 | 5th Contributor |
+| 2025 | China ITS Association S&T Progress Award<br><small>High-Frequency Data-Driven Generative Decision-Making for Pavement Maintenance: Key Technologies and Applications</small> | **Second Prize** | 中国智能交通协会 | 3rd Contributor |
+| 2024 | China Highway Association S&T Progress Award | **First Prize** | 中国公路学会 | 6th Contributor |
+| 2024 | China Highway Association S&T Progress Award | **Second Prize** | 中国公路学会 | 5th Contributor |
+| 2020 | Shanghai Municipal Science and Technology Progress Award | **First Prize** | 上海市人民政府 | 13th Contributor |
+| 2020 | China CIIF Innovation Leading Award | — | 中国国际工业博览会 | Contributor |
+| 2019 | China Industry-University-Research Cooperation Innovation Award | Second Prize | 中国产学研合作促进会 | 9th Contributor |
+| 2020 | China Invention Association Innovation Award | **Gold Award** | 中国发明协会 | Contributor |
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 年份 | 奖项 | 等级 | 授予单位 | 角色 |
 |------|-------|-------|--------------|------|
-| 2024 | 中国公路学会科学技术进步奖 | **一等奖** | 中国公路学会 | 参与人（R006） |
-| 2024 | 中国公路学会科学技术进步奖 | **二等奖** | 中国公路学会 | 参与人（R005） |
-| 2025 | 中国智能交通协会科学技术进步奖 | **二等奖** | 中国智能交通协会 | **第3完成人** |
-| 2020 | 上海市科学技术进步奖 | **一等奖** | 上海市人民政府 | 参与人（R13） |
-| 2020 | 中国国际工业博览会创新引领奖 | — | 中国国际工业博览会 | 参与人 |
+| 2025 | 陕西省科学技术进步奖<br><small>市政道路设施智慧运维关键技术及应用</small> | **二等奖** | 中共陕西省委、陕西省人民政府 | 第5完成人 |
+| 2025 | 中国公路建设行业协会科学技术进步奖<br><small>农村公路养护与管理数字化成套技术研究及应用</small> | **特等奖** | 中国公路建设行业协会 | 第5完成人 |
+| 2025 | 中国智能交通协会科学技术进步奖<br><small>高频数据驱动的生成式道路路面养护决策关键技术及应用</small> | **二等奖** | 中国智能交通协会 | 第3完成人 |
+| 2024 | 中国公路学会科学技术进步奖 | **一等奖** | 中国公路学会 | 第6完成人 |
+| 2024 | 中国公路学会科学技术进步奖 | **二等奖** | 中国公路学会 | 第5完成人 |
+| 2020 | 上海市科学技术进步奖 | **一等奖** | 上海市人民政府 | 第13完成人 |
+| 2020 | 中国国际工业博览会创新引领奖 | — | 中国国际工业博览会 | 完成人 |
 | 2019 | 中国产学研合作促进会创新奖 | 二等奖 | 中国产学研合作促进会 | 第9完成人 |
-| 2020 | 中国发明协会创新奖 | **金奖** | 中国发明协会 | 参与人 |
+| 2020 | 中国发明协会创新奖 | **金奖** | 中国发明协会 | 完成人 |
 
 </div>
 
