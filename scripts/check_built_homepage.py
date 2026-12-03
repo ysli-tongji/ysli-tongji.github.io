@@ -49,7 +49,7 @@ def check(page, data_root=ROOT/'_data'):
  for anchor,category,groups in [('-awards--honors','awards',[('science',['year','name','level','organization','role']),('competition',['year','name','level','role']),('honor',['year','name','organization'])]),('-patents','patents',[('international',['number','title','country','year','role']),('chinese',['number','title','year','role'])])]:
   expected=[]
   for group,fields in groups:
-   records=sorted([x for x in data[category] if x['group']==group], key=lambda x:str(x['year']), reverse=True)
+   records=list(reversed(sorted([x for x in data[category] if x['group']==group], key=lambda x:str(x['year']))))
    for lang in ['en','zh']:
     expected.append([[str(x[f][lang] if isinstance(x[f],dict) else x[f]) for f in fields] for x in records])
   actual=[[[c.get_text(' ',strip=True) for c in row.select('td')] for row in t.select('tbody tr')] for t in tables(anchor)]
