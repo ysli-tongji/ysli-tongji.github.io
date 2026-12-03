@@ -1,0 +1,232 @@
+# 填写模板，不是正式数据。替换TODO、补齐必需字段后，将单条记录加入对应数据列表。
+# 公开字段须先确认；未知值null不代表否。不要直接复制整份模板进_data。
+publications_primary:
+  id: publications-todo
+  group: primary
+  title_original: TODO
+  doi: TODO
+  issue_year: TODO
+  venue: TODO
+  online_date: null
+  review_status: pending
+  figure:
+    src: TODO
+    alt: TODO
+  authors:
+  - name: TODO
+    highlight: false
+    corresponding: null
+    equal_contribution: null
+  summary:
+    zh: TODO
+    en: TODO
+  citation:
+    count: null
+    source: null
+    as_of: null
+  notes_inline: ''
+publications_collaborative:
+  id: publications-todo
+  group: collaborative
+  issue_year: TODO
+  title_original: TODO
+  doi: TODO
+  venue: TODO
+  role:
+    en: TODO
+    zh: TODO
+  online_date: null
+  review_status: pending
+publications_chinese:
+  id: publications-todo
+  group: chinese
+  citation_text: TODO
+  review_status: pending
+  online_date: null
+news_true:
+  id: news-todo
+  event_date: TODO
+  featured: true
+  related_ids: []
+  translations:
+    zh:
+      date_label: TODO
+      tag: TODO
+      title: TODO
+      body: TODO
+    en:
+      date_label: TODO
+      tag: TODO
+      title: TODO
+      body: TODO
+  highlight: false
+  links: []
+  review_status: pending
+news_false:
+  id: news-todo
+  event_date: TODO
+  featured: false
+  related_ids: []
+  text:
+    en: TODO
+    zh: TODO
+  review_status: pending
+awards_science:
+  id: awards-todo
+  group: science
+  review_status: pending
+  year: TODO
+  name:
+    en: TODO
+    zh: TODO
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: TODO
+    zh: TODO
+  level_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: TODO
+    zh: TODO
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: TODO
+    zh: TODO
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+awards_competition:
+  id: awards-todo
+  group: competition
+  review_status: pending
+  year: TODO
+  name:
+    en: TODO
+    zh: TODO
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: TODO
+    zh: TODO
+  level_emphasis:
+    en: false
+    zh: false
+  role:
+    en: TODO
+    zh: TODO
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+awards_honor:
+  id: awards-todo
+  group: honor
+  review_status: pending
+  year: TODO
+  name:
+    en: TODO
+    zh: TODO
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: TODO
+    zh: TODO
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+patents_international:
+  id: patents-todo
+  group: international
+  review_status: pending
+  number: TODO
+  title:
+    en: TODO
+    zh: TODO
+  title_emphasis:
+    en: false
+    zh: false
+  country:
+    en: TODO
+    zh: TODO
+  country_emphasis:
+    en: false
+    zh: false
+  year: TODO
+  role:
+    en: TODO
+    zh: TODO
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+  status: null
+  jurisdiction: TODO
+patents_chinese:
+  id: patents-todo
+  group: chinese
+  review_status: pending
+  number: TODO
+  title:
+    en: TODO
+    zh: TODO
+  title_emphasis:
+    en: false
+    zh: false
+  year: TODO
+  role:
+    en: TODO
+    zh: TODO
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+  status: null
+  jurisdiction: TODO
+education_none:
+  id: education-todo
+  review_status: pending
+  display:
+    en: TODO, __YEAR__
+    zh: TODO，__YEAR__年
+  end_year: TODO
+  start_year: null
+  degree: TODO
+  institution:
+    en: TODO
+    zh: TODO
+service_none:
+  id: service-todo
+  review_status: pending
+  display:
+    en: TODO, __TERM__
+    zh: TODO，__TERM__年
+  start_year: TODO
+  end_year: TODO
+  type: committee
+student:
+  id: student-todo
+  name:
+    zh: TODO
+    en: null
+  status: current
+  degree: master
+  entry_year: null
+  graduation_year: null
+  mentoring_type: co_supervised
+  research:
+    zh: TODO
+    en: TODO
+  achievement_refs: []
+  photo: null
+  links: []
+  destination: null
+  visible: false
