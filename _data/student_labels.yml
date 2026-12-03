@@ -1,0 +1,8 @@
+degree:
+  bachelor: {zh: 本科生, en: Undergraduate}
+  master: {zh: 硕士研究生, en: Master's student}
+  phd: {zh: 博士研究生, en: Doctoral student}
+mentoring:
+  primary: {zh: 独立指导, en: Primary supervision}
+  co_supervised: {zh: 共同指导, en: Co-supervision}
+  undergraduate_research: {zh: 本科科研指导, en: Undergraduate research mentoring}

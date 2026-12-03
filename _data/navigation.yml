@@ -12,6 +12,11 @@ main:
     title_zh: "论文"
     url: "/#-publications"
 
+  - title: "Students"
+    title_zh: "学生与指导"
+    url: "/#students"
+    requires_students: true
+
   - title: "Awards & Honors"
     title_zh: "奖项"
     url: "/#-awards--honors"

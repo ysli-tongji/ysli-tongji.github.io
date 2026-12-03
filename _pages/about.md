@@ -163,6 +163,8 @@ redirect_from:
 
 ---
 
+{% include students.html %}
+
 <h1 id="-awards--honors">🏅 <span class="i18n-en">Awards &amp; Honors</span><span class="i18n-zh">奖项与荣誉</span></h1>
 
 

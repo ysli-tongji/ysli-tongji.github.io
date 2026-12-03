@@ -1,0 +1,16 @@
+{% assign student = include.student %}
+<article class="student-card" id="{{ student.id | escape }}">
+<div class="student-card__header">
+{% if student.photo %}<img class="student-card__photo" src="{{ student.photo | escape }}" alt="{{ student.name.zh | escape }}" loading="lazy">{% else %}<span class="student-card__initial" aria-hidden="true">{{ student.name.zh | slice: 0, 1 | escape }}</span>{% endif %}
+<div><h3><span class="i18n-zh">{{ student.name.zh | escape }}</span><span class="i18n-en">{{ student.name.en | default: student.name.zh | escape }}</span></h3>
+<p class="student-card__meta"><span class="i18n-zh">{{ site.data.student_labels.degree[student.degree].zh }} · {{ student.entry_year }}级{% if student.graduation_year %} · {{ student.graduation_year }}年毕业{% endif %}</span><span class="i18n-en">{{ site.data.student_labels.degree[student.degree].en }} · Entry {{ student.entry_year }}{% if student.graduation_year %} · Graduated {{ student.graduation_year }}{% endif %}</span></p>
+</div></div>
+<p class="student-card__meta"><span class="i18n-zh">{{ site.data.student_labels.mentoring[student.mentoring_type].zh }}</span><span class="i18n-en">{{ site.data.student_labels.mentoring[student.mentoring_type].en }}</span></p>
+<p><span class="i18n-zh">{{ student.research.zh | escape }}</span><span class="i18n-en">{{ student.research.en | escape }}</span></p>
+{% if student.achievement_refs.size > 0 %}<ul class="student-card__achievements">
+{% for ref in student.achievement_refs limit:2 %}{% assign paper = site.data.publications | where: "id", ref | first %}{% assign award = site.data.awards | where: "id", ref | first %}
+{% if paper %}<li>{% if paper.doi %}<a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.title_original | default: paper.citation_text | escape }}</a>{% else %}{{ paper.title_original | default: paper.citation_text | escape }}{% endif %}</li>{% elsif award %}<li><span class="i18n-zh">{{ award.name.zh | escape }}</span><span class="i18n-en">{{ award.name.en | escape }}</span></li>{% endif %}
+{% endfor %}</ul>{% endif %}
+{% if student.destination %}<p class="student-card__meta"><span class="i18n-zh">{{ student.destination.zh | escape }}</span><span class="i18n-en">{{ student.destination.en | escape }}</span></p>{% endif %}
+{% if student.links.size > 0 %}<div class="student-card__links">{% for link in student.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div>{% endif %}
+</article>

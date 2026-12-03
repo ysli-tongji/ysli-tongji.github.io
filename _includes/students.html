@@ -1,0 +1,15 @@
+{% assign visible_students = site.data.students | where: "visible", true %}
+{% if visible_students.size > 0 %}
+<hr>
+<h1 id="students"><span class="i18n-en">Students &amp; Mentoring</span><span class="i18n-zh">学生与指导</span></h1>
+{% assign statuses = "current,alumni" | split: "," %}
+{% for status in statuses %}
+{% assign group = visible_students | where: "status", status | sort: "entry_year" | reverse %}
+{% if group.size > 0 %}
+<h2>{% if status == "current" %}<span class="i18n-en">Current Students</span><span class="i18n-zh">在读学生</span>{% else %}<span class="i18n-en">Alumni</span><span class="i18n-zh">毕业学生</span>{% endif %}</h2>
+<div class="student-grid">
+{% for student in group %}{% include student-card.html student=student %}{% endfor %}
+</div>
+{% endif %}
+{% endfor %}
+{% endif %}

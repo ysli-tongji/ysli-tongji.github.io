@@ -41,3 +41,6 @@ for anchor,blocks in expected.items():
   if getattr(el,'name',None)=='div':actual.append(re.sub(r'\s+',' ',str(el)).strip())
  assert actual==blocks,anchor+' section markup changed'
 print('PASS: education/service/media bilingual content, nesting and emphasis unchanged')
+
+assert not soup.find(id="students"), "Empty student dataset must not show a section"
+assert not soup.select_one('a[href="/#students"]'), "Empty student dataset must not show navigation"
