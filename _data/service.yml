@@ -1,0 +1,18 @@
+- id: service-1
+  review_status: pending
+  display:
+    en: '**Youth Committee Member**, Intelligent Highway — Advanced Sensing and Digital Infrastructure Committee,
+      World Transportation Congress (WTC), __TERM__'
+    zh: 世界交通运输大会（WTC）智能公路——先进感知与数字基础设施委员会**青年委员会委员**，__TERM__年
+  start_year: '2023'
+  end_year: '2026'
+  type: committee
+- id: service-2
+  review_status: pending
+  display:
+    en: '**Reviewer** for journals including: *Automation in Construction*, *IEEE TITS*, *Computer-Aided Civil and
+      Infrastructure Engineering*, *Transportation Research Part C*, *IJPE*, etc.'
+    zh: 担任以下期刊**审稿人**：《建设自动化》、*IEEE TITS*、《计算机辅助土木与基础设施工程》、《交通研究C辑》、*IJPE* 等
+  start_year: null
+  end_year: null
+  type: reviewer

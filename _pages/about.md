@@ -299,18 +299,16 @@ redirect_from:
 
 <div class="i18n-en-block" markdown="1">
 
-- **Ph.D.** in Transportation Engineering, Tongji University, 2023
-  - Dissertation: *基于激光点云数据的道路预防性养护性能评估方法研究*
-  - Advisor: Prof. Yuchuan Du &nbsp;|&nbsp; Award: Outstanding Doctoral Dissertation
-- **B.Eng.** in Traffic Engineering, Tongji University, 2017
+{% for entry in site.data.education %}
+- {{ entry.display.en | replace: "__YEAR__", entry.end_year }}
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
-- **博士** 交通运输工程，同济大学，2023年
-  - 论文：*基于激光点云数据的道路预防性养护性能评估方法研究*
-  - 导师：杜豫川教授 &nbsp;|&nbsp; 荣誉：优秀博士学位论文
-- **本科** 交通工程，同济大学，2017年
+{% for entry in site.data.education %}
+- {{ entry.display.zh | replace: "__YEAR__", entry.end_year }}
+{%- endfor %}
 
 </div>
 
@@ -320,14 +318,16 @@ redirect_from:
 
 <div class="i18n-en-block" markdown="1">
 
-- **Youth Committee Member**, Intelligent Highway — Advanced Sensing and Digital Infrastructure Committee, World Transportation Congress (WTC), 2023–2026
-- **Reviewer** for journals including: *Automation in Construction*, *IEEE TITS*, *Computer-Aided Civil and Infrastructure Engineering*, *Transportation Research Part C*, *IJPE*, etc.
+{% for entry in site.data.service %}{% assign term = entry.start_year | append: "–" | append: entry.end_year %}
+- {{ entry.display.en | replace: "__TERM__", term }}
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
-- 世界交通运输大会（WTC）智能公路——先进感知与数字基础设施委员会**青年委员会委员**，2023–2026年
-- 担任以下期刊**审稿人**：《建设自动化》、*IEEE TITS*、《计算机辅助土木与基础设施工程》、《交通研究C辑》、*IJPE* 等
+{% for entry in site.data.service %}{% assign term = entry.start_year | append: "–" | append: entry.end_year %}
+- {{ entry.display.zh | replace: "__TERM__", term }}
+{%- endfor %}
 
 </div>
 
@@ -337,13 +337,15 @@ redirect_from:
 
 <div class="i18n-en-block" markdown="1">
 
-- **Zhejiang TV** (浙江卫视), 2023 — Featured in a segment on road detection systems and urban road risk management platforms.
-- **China Transport News** (中国交通报), 2025-04-03 — Coverage on AI-based road inspection (云路助手), p.5 Education & Talent section.
+{% for entry in site.data.media %}
+- {{ entry.display.en | replace: "__DATE__", entry.date }}
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
-- **浙江卫视**，2023年 — 在道路检测系统与城市道路风险管理平台专题节目中受到报道。
-- **中国交通报**，2025-04-03 — 报道 AI 智能道路检测产品"云路助手"，第5版教育人才专栏。
+{% for entry in site.data.media %}
+- {{ entry.display.zh | replace: "__DATE__", entry.date }}
+{%- endfor %}
 
 </div>

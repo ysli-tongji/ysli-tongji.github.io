@@ -31,3 +31,13 @@ for target in ['-awards--honors','-patents']:
 expected=json.loads(Path(__file__).with_name('awards-patents-baseline.json').read_text())
 assert actual==expected,'Award/patent migration altered visible table content'
 print('PASS: all bilingual award/patent table cells match accepted preview')
+
+import re
+expected=json.loads(Path(__file__).with_name('profile-sections-baseline.json').read_text())
+for anchor,blocks in expected.items():
+ actual=[]
+ for el in soup.find(id=anchor).next_siblings:
+  if getattr(el,'name',None)=='h1':break
+  if getattr(el,'name',None)=='div':actual.append(re.sub(r'\s+',' ',str(el)).strip())
+ assert actual==blocks,anchor+' section markup changed'
+print('PASS: education/service/media bilingual content, nesting and emphasis unchanged')
