@@ -5,7 +5,9 @@
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me" target="_self"><span class="i18n-en">Homepage</span><span class="i18n-zh">主页</span></a></li>
+          {% assign visible_students = site.data.students | where: "visible", true %}
           {% for link in site.data.navigation.main %}
+            {% if link.requires_students and visible_students.size == 0 %}{% continue %}{% endif %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">
               <span class="i18n-en">{{ link.title }}</span>
               {% if link.title_zh %}<span class="i18n-zh">{{ link.title_zh }}</span>{% endif %}

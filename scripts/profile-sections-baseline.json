@@ -1,0 +1,10 @@
+{
+  "-education": [
+    "<div class=\"i18n-en-block\"> <ul> <li><strong>Ph.D.</strong> in Transportation Engineering, Tongji University, 2023 <ul> <li>Dissertation: <em>基于激光点云数据的道路预防性养护性能评估方法研究</em></li> <li> <table> <tbody> <tr> <td>Advisor: Prof. Yuchuan Du </td> <td> Award: Outstanding Doctoral Dissertation</td> </tr> </tbody> </table> </li> </ul> </li> <li><strong>B.Eng.</strong> in Traffic Engineering, Tongji University, 2017</li> </ul> </div>",
+    "<div class=\"i18n-zh-block\"> <ul> <li><strong>博士</strong> 交通运输工程，同济大学，2023年 <ul> <li>论文：<em>基于激光点云数据的道路预防性养护性能评估方法研究</em></li> <li> <table> <tbody> <tr> <td>导师：杜豫川教授 </td> <td> 荣誉：优秀博士学位论文</td> </tr> </tbody> </table> </li> </ul> </li> <li><strong>本科</strong> 交通工程，同济大学，2017年</li> </ul> </div>"
+  ],
+  "-professional-service": [
+    "<div class=\"i18n-en-block\"> <ul> <li><strong>Youth Committee Member</strong>, Intelligent Highway — Advanced Sensing and Digital Infrastructure Committee, World Transportation Congress (WTC), 2023–2026</li> <li><strong>Reviewer</strong> for journals including: <em>Automation in Construction</em>, <em>IEEE TITS</em>, <em>Computer-Aided Civil and Infrastructure Engineering</em>, <em>Transportation Research Part C</em>, <em>IJPE</em>, etc.</li> </ul> </div>",
+    "<div class=\"i18n-zh-block\"> <ul> <li>世界交通运输大会（WTC）智能公路——先进感知与数字基础设施委员会<strong>青年委员会委员</strong>，2023–2026年</li> <li>担任以下期刊<strong>审稿人</strong>：《建设自动化》、<em>IEEE TITS</em>、《计算机辅助土木与基础设施工程》、《交通研究C辑》、<em>IJPE</em> 等</li> </ul> </div>"
+  ]
+}

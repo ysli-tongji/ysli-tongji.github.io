@@ -284,3 +284,14 @@ button.lang-switcher {
   border: 1px solid #ddd;
   background: #fff;
 }
+
+.student-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem; }
+.student-card { border:1px solid #dce5ee; border-radius:8px; padding:1.2rem; background:#fff; min-width:0; overflow-wrap:anywhere; }
+.student-card__header { display:flex; align-items:center; gap:.8rem; }
+.page__content .student-card h3 { margin:0; font-size:1.15rem; color:#214e89; }
+.student-card__photo,.student-card__initial { width:64px; height:64px; flex:0 0 64px; border-radius:50%; object-fit:cover; }
+.student-card__initial { display:flex; align-items:center; justify-content:center; background:#edf5fd; color:#214e89; font-size:1.4rem; }
+.page__content .student-card__meta { color:#516477; font-size:.875rem; margin:.45rem 0; }
+.page__content .student-card p,.page__content .student-card li { font-size:1rem; }
+.student-card__links { display:flex; flex-wrap:wrap; gap:.8rem; }
+@media(max-width:650px) { .student-grid { grid-template-columns:1fr; } }

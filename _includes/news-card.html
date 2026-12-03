@@ -1,0 +1,11 @@
+<article class="news-card{% if item.highlight %} news-card--highlight{% endif %}">
+    <div class="news-card__meta">
+      <span class="news-card__date">{{ item.translations[include.lang].date_label }}</span>
+      <span class="news-card__tag">{{ item.translations[include.lang].tag }}</span>
+    </div>
+    <h2>{{ item.translations[include.lang].title }}</h2>
+    <p>{{ item.translations[include.lang].body }}</p>
+    <div class="news-card__links">
+      {% for link in item.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+    </div>
+  </article>

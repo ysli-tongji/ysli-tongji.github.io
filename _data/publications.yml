@@ -1,0 +1,789 @@
+- id: publication-hyperspectral
+  group: primary
+  title_original: Spectral-texture coupled deep learning framework for pavement skid
+    resistance assessment using hyperspectral imagery
+  doi: 10.1016/j.conbuildmat.2026.147434
+  issue_year: '2026'
+  venue: Construction and Building Materials
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/hyperspectral.webp
+    alt: Combines material-sensitive spectra and surface texture to assess pavement
+      skid resistance.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Zihang Weng
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Lunpeng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 把材料光谱和表面纹理联合起来，评估路面抗滑性能。
+    en: Combines material-sensitive spectra and surface texture to assess pavement
+      skid resistance.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: null
+  legacy_new_until: '2027-01-01'
+  notes_inline: ''
+- id: publication-maintenance-graph
+  group: primary
+  title_original: Optimising routine road maintenance through spatio-temporal deep
+    graph clustering of pavement distress
+  doi: 10.1080/10298436.2026.2718480
+  issue_year: '2026'
+  venue: International Journal of Pavement Engineering
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/maintenance-graph.webp
+    alt: Uses spatio-temporal distress patterns to delineate routine maintenance zones.
+  authors:
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Shuai Zhu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Qian Gao
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 按病害的时空关联聚类，划分日常养护作业区。
+    en: Uses spatio-temporal distress patterns to delineate routine maintenance zones.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: null
+  legacy_new_until: '2027-08-17'
+  notes_inline: ''
+- id: publication-aid
+  group: primary
+  title_original: 'AID-VLM: The Vision-Language Model for Traffic Incident Understanding'
+  doi: 10.1049/itr2.70271
+  issue_year: '2026'
+  venue: IET Intelligent Transport Systems
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/aid.webp
+    alt: Uses traffic video and domain knowledge for incident detection, description
+      and causal reasoning.
+  authors:
+  - name: Shuai Zhu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Jun Wan
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 把交通视频和领域知识用于事件检测、描述与成因推演。
+    en: Uses traffic video and domain knowledge for incident detection, description
+      and causal reasoning.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: null
+  legacy_new_until: '2027-07-03'
+  notes_inline: ''
+- id: publication-city-logistics
+  group: primary
+  title_original: City-Level Pavement Distress Inspection Using Crowdsourced Data
+    of Logistics Vehicles
+  doi: 10.1109/TITS.2025.3629112
+  issue_year: '2026'
+  venue: IEEE Transactions on Intelligent Transportation Systems
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/city-logistics.webp
+    alt: Uses crowdsourced observations from logistics vehicles to identify and track
+      citywide pavement distress.
+  authors:
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Hanlin Yang
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 用物流车辆的众包巡检数据识别和跟踪城市道路病害。
+    en: Uses crowdsourced observations from logistics vehicles to identify and track
+      citywide pavement distress.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 2
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-full-section
+  group: primary
+  title_original: Enhanced Full-Section Pavement Rutting Detection via Structured
+    Light and Texture-Aware Point-Cloud Registration
+  doi: 10.3390/app152011283
+  issue_year: '2025'
+  venue: Applied Sciences
+  online_date: null
+  review_status: pending
+  figure:
+    src: https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png
+    alt: Registers structured-light point clouds using texture cues to identify full-section
+      ruts.
+  authors:
+  - name: Huayong Zhu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Feng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Ziyue Gao
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 利用纹理特征配准结构光点云，识别全断面车辙。
+    en: Registers structured-light point clouds using texture cues to identify full-section
+      ruts.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 1
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-unsupervised-rut
+  group: primary
+  title_original: Unsupervised pavement rutting detection using structured light and
+    area-based deep learning
+  doi: 10.1016/j.autcon.2025.106235
+  issue_year: '2025'
+  venue: Automation in Construction
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/unsupervised-rut.webp
+    alt: Extracts features from structured-light point clouds for unsupervised pavement
+      rutting detection.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Lunpeng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Shengchuan Jiang
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Zihang Weng
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 从结构光点云提取路表特征，不依赖病害标签识别车辙。
+    en: Extracts features from structured-light point clouds for unsupervised pavement
+      rutting detection.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 11
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-aggregate-3d
+  group: primary
+  title_original: Aggregate-level 3D analysis of asphalt pavement deterioration using
+    laser scanning and vision transformer
+  doi: 10.1016/j.autcon.2025.106380
+  issue_year: '2025'
+  venue: Automation in Construction
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/aggregate-3d.webp
+    alt: Combines laser scans and a vision transformer to analyze asphalt deterioration
+      at aggregate level.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Zihang Weng
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 用激光扫描和视觉 Transformer 分割单颗集料，分析路面劣化。
+    en: Combines laser scans and a vision transformer to analyze asphalt deterioration
+      at aggregate level.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 42
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-test-time
+  group: primary
+  title_original: 'Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing
+    Cross-Scenario Pavement Distress Detection'
+  doi: 10.3390/app142411974
+  issue_year: '2024'
+  venue: Applied Sciences
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/tta-2024-method.webp
+    alt: Adapts viewpoint, foreground attention and feature statistics at inference
+      without target-domain labels.
+  authors:
+  - name: Yushuo Hou
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Mengyun Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Lunpeng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Jiang Yu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 不标注目标场景，在推理时调整视角、前景关注和特征统计。
+    en: Adapts viewpoint, foreground attention and feature statistics at inference
+      without target-domain labels.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 6
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-digital-sand-patch
+  group: primary
+  title_original: 'Digital sand patch: Using laser scanning and discrete element simulation
+    for rapider pavement texture depth measurement'
+  doi: 10.1016/j.measurement.2024.115139
+  issue_year: '2024'
+  venue: Measurement
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/digital-sand-patch.webp
+    alt: Estimates pavement texture depth with laser surface reconstruction and simulated
+      sand particles.
+  authors:
+  - name: Lunpeng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yishun Li
+    highlight: true
+    corresponding: true
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 用激光重建路表并模拟砂粒填充，估计路面构造深度。
+    en: Estimates pavement texture depth with laser surface reconstruction and simulated
+      sand particles.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 12
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-cross-scene
+  group: primary
+  title_original: Cross-scene pavement distress detection by a novel transfer learning
+    framework
+  doi: 10.1111/mice.12674
+  issue_year: '2021'
+  venue: Computer-Aided Civil and Infrastructure Engineering
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/cross-scene.webp
+    alt: Combines data and model transfer to adapt an existing detector to a new inspection
+      scene.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Pengyu Che
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 把数据迁移和模型迁移结合起来，让已有检测器适应新场景。
+    en: Combines data and model transfer to adapt an existing detector to a new inspection
+      scene.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 149
+  legacy_new_until: null
+  notes_inline: '<span class="i18n-zh">ESI 高被引论文</span><span class="i18n-en">ESI Highly
+    Cited Paper</span> · '
+- id: publication-subsurface
+  group: primary
+  title_original: Deep learning-based pavement subsurface distress detection via ground
+    penetrating radar data
+  doi: 10.1016/j.autcon.2022.104516
+  issue_year: '2022'
+  venue: Automation in Construction
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/subsurface.webp
+    alt: Uses layer-specific GPR gain and phase-preserving encoding to detect subsurface
+      distress.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Guanghua Yue
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Qian Gao
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 通过雷达分层增益和保相编码，检测道路内部病害。
+    en: Uses layer-specific GPR gain and phase-preserving encoding to detect subsurface
+      distress.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 140
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-contrack
+  group: primary
+  title_original: 'ConTrack Distress Dataset: A Continuous Observation for Pavement
+    Deterioration Spatio-Temporal Analysis'
+  doi: 10.1109/tits.2022.3201968
+  issue_year: '2022'
+  venue: IEEE Transactions on Intelligent Transportation Systems
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/contrack.webp
+    alt: Matches locations and distress across repeated inspections to document deterioration.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Qian Gao
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Difei Wu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Feng Li
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 用重复巡检匹配同一位置和同一病害，记录其演化。
+    en: Matches locations and distress across repeated inspections to document deterioration.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 26
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-roadid
+  group: primary
+  title_original: 'RoadID: A Dedicated Deep Convolutional Neural Network for Multipavement
+    Distress Detection'
+  doi: 10.1061/JPEODX.0000317
+  issue_year: '2021'
+  venue: 'Journal of Transportation Engineering, Part B: Pavements'
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/roadid.webp
+    alt: Uses a dedicated convolutional network for multiple pavement distress types.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yu Shen
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Jing Cao
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Shanchuan Yu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 用专门的卷积网络统一识别多种路面病害。
+    en: Uses a dedicated convolutional network for multiple pavement distress types.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 38
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-ride-comfort
+  group: primary
+  title_original: A novel evaluation method for pavement distress based on impact
+    of ride comfort
+  doi: 10.1080/10298436.2020.1765241
+  issue_year: '2020'
+  venue: International Journal of Pavement Engineering
+  online_date: null
+  review_status: pending
+  figure:
+    src: /images/papers/ride-comfort.webp
+    alt: Aligns distress locations with vehicle vibration to evaluate pavement distress
+      through ride comfort.
+  authors:
+  - name: Yishun Li
+    highlight: true
+    corresponding: false
+    equal_contribution: false
+  - name: Chenglong Liu
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Yuchuan Du
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  - name: Shengchuan Jiang
+    highlight: false
+    corresponding: false
+    equal_contribution: false
+  summary:
+    zh: 对齐病害位置和车辆振动，从行驶舒适性评价路面病害。
+    en: Aligns distress locations with vehicle vibration to evaluate pavement distress
+      through ride comfort.
+  citation:
+    source: Google Scholar
+    as_of: '2026-11-30'
+    count: 43
+  legacy_new_until: null
+  notes_inline: ''
+- id: publication-collaborative-1
+  group: collaborative
+  issue_year: '2027'
+  title_original: 'Robust trajectory tracking for low-altitude logistics UAVs under
+    spatiotemporal disturbances: A decoupled representation reinforcement learning
+    approach'
+  doi: 10.1016/j.trc.2026.106104
+  venue: 'Transportation Research Part C: Emerging Technologies'
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-2
+  group: collaborative
+  issue_year: '2026'
+  title_original: 'UniCM: A Unified Consistency Model For Efficient Multimodal Generation
+    and Understanding'
+  doi: 10.18653/v1/2026.findings-acl.906
+  venue: Findings of ACL 2026
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-3
+  group: collaborative
+  issue_year: '2026'
+  title_original: Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous
+    distribution of pavement friction coefficients
+  doi: 10.26599/FRICT.2025.9441186
+  venue: Friction
+  role:
+    en: 6th
+    zh: 第6作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-4
+  group: collaborative
+  issue_year: '2026'
+  title_original: Probabilistic vehicle speed prediction and reliability-based design
+    optimization of mountainous freeway renovation using Transformer and active learning
+    surrogates
+  doi: 10.1016/j.aap.2026.108453
+  venue: Accident Analysis & Prevention
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-5
+  group: collaborative
+  issue_year: '2026'
+  title_original: Comparative analysis of road subsurface defect detection models
+    using multiple GPR display formats and multi-image feature fusion networks
+  doi: 10.1080/10298436.2025.2612216
+  venue: International Journal of Pavement Engineering
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-6
+  group: collaborative
+  issue_year: '2025'
+  title_original: A Large-Scale Image Repository for Automated Pavement Distress Analysis
+    and Degradation Trend Prediction
+  doi: 10.1038/s41597-025-05748-5
+  venue: Scientific Data
+  role:
+    en: 8th
+    zh: 第8作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-7
+  group: collaborative
+  issue_year: '2024'
+  title_original: Advances in automatic identification of road subsurface distress
+    using GPR (Review)
+  doi: null
+  venue: AutoCon
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-8
+  group: collaborative
+  issue_year: '2023'
+  title_original: Effective pavement skid resistance measurement
+  doi: null
+  venue: CACAIE
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-9
+  group: collaborative
+  issue_year: '2023'
+  title_original: Traffic bottlenecks in long freeway tunnels
+  doi: null
+  venue: TUST* (Q1)
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-10
+  group: collaborative
+  issue_year: '2021'
+  title_original: Large-scale pavement roughness with crowdsourced data (semi-supervised)
+  doi: null
+  venue: TRC* (Q1)
+  role:
+    en: 3rd
+    zh: 第3作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-11
+  group: collaborative
+  issue_year: '2020'
+  title_original: Rapid Estimation of Road Friction for Anti-Skid Autonomous Driving
+  doi: null
+  venue: IEEE TITS* (Q1)
+  role:
+    en: 4th
+    zh: 第4作者
+  online_date: null
+  review_status: pending
+- id: publication-collaborative-12
+  group: collaborative
+  issue_year: '2018'
+  title_original: Velocity Control Strategies for Automated Vehicle Comfort
+  doi: null
+  venue: IEEE ITSM
+  role:
+    en: 3rd
+    zh: 第3作者
+  online_date: null
+  review_status: pending
+- id: publication-chinese-1
+  group: chinese
+  citation_text: '**李亦舜**, 刘成龙, 曹静, 李峰, 杜豫川. 基于深度学习的路面病害检测与时空追溯方法. *长安大学学报（自然科学版）*,
+    2022.'
+  review_status: pending
+- id: publication-chinese-2
+  group: chinese
+  citation_text: '**李亦舜**, 杜豫川, 刘成龙, 岳光华, 李峰. 基于自适应课程学习的探地雷达道路隐伏病害检测增强. *中国公路学报*,
+    2024.'
+  review_status: pending
+- id: publication-chinese-3
+  group: chinese
+  citation_text: 吴荻非, 刘成龙, ..., **李亦舜**. 基于车辆参数估计的振动式路面平整度检测标定方法. *中国公路学报*, 2024.
+  review_status: pending

@@ -1,0 +1,140 @@
+- id: news-esi-2026
+  event_date: 2026-05
+  featured: true
+  related_ids: []
+  translations:
+    zh:
+      date_label: '2026.05'
+      tag: ESI 高被引论文
+      title: 发表于 Automation in Construction 的论文入选 ESI 高被引论文
+      body: "\n      我们发表于 <em>Automation in Construction</em> 的论文<strong>《Aggregate-level\
+        \ 3D analysis of asphalt pavement deterioration using laser scanning and vision\
+        \ transformer》</strong>在 2026 年 5 月 ESI 更新中入选<strong>高被引论文</strong>。该研究融合激光扫描与视觉\
+        \ Transformer 模型，从集料尺度刻画沥青路面劣化过程，论文被引表现进入同学科、同发表年度全球前 1%。\n    "
+    en:
+      date_label: May 2026
+      tag: ESI Highly Cited Paper
+      title: Our Automation in Construction paper recognized as an ESI Highly Cited
+        Paper
+      body: "\n      Our paper <strong>\"Aggregate-level 3D analysis of asphalt pavement\
+        \ deterioration using laser scanning and vision transformer\"</strong>\n \
+        \     has been selected as an <strong>ESI Highly Cited Paper</strong> in the\
+        \ May 2026 update. Published in <em>Automation in Construction</em>, the study\
+        \ uses laser scanning and vision transformer models to characterize asphalt\
+        \ pavement deterioration at the aggregate level, and is now ranked among the\
+        \ top 1% of papers in its ESI field and publication year by citations.\n \
+        \   "
+  highlight: true
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.autcon.2025.106380
+- id: news-unicm-2026
+  event_date: '2026'
+  featured: true
+  related_ids:
+  - publication-collaborative-2
+  translations:
+    zh:
+      date_label: '2026'
+      tag: Findings of ACL 2026
+      title: 合作论文 UniCM 发表于 Findings of ACL 2026
+      body: "\n      合作论文<strong>《UniCM: A Unified Consistency Model For Efficient\
+        \ Multimodal Generation and Understanding》</strong>发表于 <strong>Findings of\
+        \ ACL 2026</strong>。该工作与上海交通大学<strong>邓志杰</strong>老师等合作者共同完成，提出面向多模态生成与理解的一致性模型统一框架，在文本生成图像、图像生成文本等任务中兼顾生成质量与推理效率，显著降低采样开销。\n\
+        \    "
+    en:
+      date_label: '2026'
+      tag: Findings of ACL 2026
+      title: UniCM published in Findings of ACL 2026
+      body: "\n      Our collaborative paper <strong>\"UniCM: A Unified Consistency\
+        \ Model For Efficient Multimodal Generation and Understanding\"</strong> was\
+        \ published in <strong>Findings of ACL 2026</strong>. Developed with collaborators\
+        \ including <strong>Prof. Zhijie Deng</strong> from Shanghai Jiao Tong University,\
+        \ the work proposes a unified consistency-model framework for both multimodal\
+        \ generation and understanding, enabling efficient text-to-image and image-to-text\
+        \ modeling with substantially reduced sampling cost.\n    "
+  highlight: false
+  links:
+  - label: ACL Anthology
+    url: https://aclanthology.org/2026.findings-acl.906/
+- id: news-update-1
+  event_date: 2025-10
+  featured: false
+  related_ids: []
+  text:
+    en: '*2025.10* &nbsp;🎉 Two Chinese invention patents authorized (ZL 2024 1 1527641.2;
+      ZL 2024 1 1721196.3).'
+    zh: '*2025.10* &nbsp;🎉 两项中国发明专利授权（ZL 2024 1 1527641.2；ZL 2024 1 1721196.3）。'
+- id: news-update-2
+  event_date: 2025-06
+  featured: false
+  related_ids: []
+  text:
+    en: '*2025.06* &nbsp; Paper "Unsupervised pavement rutting detection using structured
+      light and area-based deep learning" published in ***Automation in Construction***
+      (SCI Q1).'
+    zh: '*2025.06* &nbsp; 论文《基于结构光与区域深度学习的无监督路面车辙检测》发表于《建设自动化》（SCI Q1）。'
+- id: news-update-3
+  event_date: 2025-04
+  featured: false
+  related_ids: []
+  text:
+    en: '*2025.04* &nbsp; Featured in China Transport News (中国交通报) on AI road inspection
+      technology.'
+    zh: '*2025.04* &nbsp; 受《中国交通报》专题报道，主题为 AI 智能道路检测技术。'
+- id: news-update-4
+  event_date: 2025-03
+  featured: false
+  related_ids: []
+  text:
+    en: '*2025.03* &nbsp; Paper "Aggregate-level 3D analysis of asphalt pavement deterioration"
+      published in ***Automation in Construction*** (SCI Q1).'
+    zh: '*2025.03* &nbsp; 论文《基于激光扫描与视觉变换器的沥青路面劣化集料级三维分析》发表于《建设自动化》（SCI Q1）。'
+- id: news-update-5
+  event_date: 2024-12
+  featured: false
+  related_ids: []
+  text:
+    en: '*2024.12* &nbsp;🏆 Won the China ITS Association Science and Technology Award
+      (Second Prize, 3rd contributor).'
+    zh: '*2024.12* &nbsp;🏆 荣获中国智能交通协会科学技术奖**二等奖**（第3完成人）。'
+- id: news-update-6
+  event_date: 2024-12
+  featured: false
+  related_ids: []
+  text:
+    en: '*2024.12* &nbsp;🏆 Won the China Highway Association Science and Technology
+      Progress Award — **First Prize** (2024) and **Second Prize** (2024).'
+    zh: '*2024.12* &nbsp;🏆 荣获中国公路学会科学技术进步奖**一等奖**（2024）及**二等奖**（2024）。'
+- id: news-update-7
+  event_date: 2024-10
+  featured: false
+  related_ids: []
+  text:
+    en: '*2024.10* &nbsp;🥇 Won the **Gold Award** at the 2024 Higher Education Invention
+      Selection Competition (2nd contributor).'
+    zh: '*2024.10* &nbsp;🥇 荣获2024年高等院校发明选拔赛**金奖**（第2完成人）。'
+- id: news-update-8
+  event_date: 2023-12
+  featured: false
+  related_ids: []
+  text:
+    en: '*2023.12* &nbsp; Appointed as **Youth Committee Member** of the World Transportation
+      Congress (WTC), 2023–2026.'
+    zh: '*2023.12* &nbsp; 当选世界交通运输大会（WTC）**青年委员会委员**，任期2023–2026年。'
+- id: news-update-9
+  event_date: 2023-06
+  featured: false
+  related_ids: []
+  text:
+    en: '*2023.06* &nbsp;🏅 Awarded **Shanghai Outstanding Graduate** (2023 cohort)
+      by Shanghai Municipal Education Commission.'
+    zh: '*2023.06* &nbsp;🏅 荣获**上海市优秀毕业生**称号（2023届，上海市教育委员会）。'
+- id: news-update-10
+  event_date: 2023-01
+  featured: false
+  related_ids: []
+  text:
+    en: '*2023.01* &nbsp;🏅 Awarded **Outstanding Doctoral Dissertation** of Tongji
+      University (2023).'
+    zh: '*2023.01* &nbsp;🏅 荣获同济大学**优秀博士学位论文**奖（2023年）。'

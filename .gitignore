@@ -1,3 +1,7 @@
 _site/
 push.sh
 .DS_Store
+
+# Local dependency and build state
+.bundle/
+.jekyll-metadata

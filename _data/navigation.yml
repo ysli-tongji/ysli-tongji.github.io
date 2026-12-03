@@ -20,6 +20,11 @@ main:
     title_zh: "专利"
     url: "/#-patents"
 
+  - title: "Students"
+    title_zh: "学生与指导"
+    url: "/#students"
+    requires_students: true
+
   - title: "Education"
     title_zh: "教育经历"
     url: "/#-education"

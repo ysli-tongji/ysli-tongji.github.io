@@ -1,0 +1,16 @@
+- id: media-1
+  review_status: pending
+  display:
+    en: '**Zhejiang TV** (浙江卫视), __DATE__ — Featured in a segment on road detection systems and urban road risk
+      management platforms.'
+    zh: '**浙江卫视**，__DATE__年 — 在道路检测系统与城市道路风险管理平台专题节目中受到报道。'
+  date: '2023'
+  url: null
+- id: media-2
+  review_status: pending
+  display:
+    en: '**China Transport News** (中国交通报), __DATE__ — Coverage on AI-based road inspection (云路助手), p.5 Education
+      & Talent section.'
+    zh: '**中国交通报**，__DATE__ — 报道 AI 智能道路检测产品"云路助手"，第5版教育人才专栏。'
+  date: '2025-04-03'
+  url: null
