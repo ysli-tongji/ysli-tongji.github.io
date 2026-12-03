@@ -1,0 +1,178 @@
+- id: patent-international-1
+  group: international
+  review_status: pending
+  number: US 11,447,150 B2
+  title:
+    en: Comfort-based self-driving planning method
+    zh: 基于舒适度的自动驾驶规划方法
+  title_emphasis:
+    en: false
+    zh: false
+  country:
+    en: 🇺🇸 USA
+    zh: 🇺🇸 美国
+  country_emphasis:
+    en: false
+    zh: false
+  year: '2022'
+  role:
+    en: 2nd inventor
+    zh: 第2发明人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 2
+  status: null
+  jurisdiction: US
+- id: patent-international-2
+  group: international
+  review_status: pending
+  number: GB2569750
+  title:
+    en: Comfort-based self-driving planning method
+    zh: 基于舒适度的自动驾驶规划方法
+  title_emphasis:
+    en: false
+    zh: false
+  country:
+    en: 🇬🇧 UK
+    zh: 🇬🇧 英国
+  country_emphasis:
+    en: false
+    zh: false
+  year: '2021'
+  role:
+    en: 2nd inventor
+    zh: 第2发明人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 2
+  status: null
+  jurisdiction: GB
+- id: patent-international-3
+  group: international
+  review_status: pending
+  number: GB2589272
+  title:
+    en: A method for creating a prediction model of driving comfort
+    zh: 一种驾驶舒适度预测模型构建方法
+  title_emphasis:
+    en: false
+    zh: false
+  country:
+    en: 🇬🇧 UK
+    zh: 🇬🇧 英国
+  country_emphasis:
+    en: false
+    zh: false
+  year: '2021'
+  role:
+    en: 2nd inventor
+    zh: 第2发明人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 2
+  status: null
+  jurisdiction: GB
+- id: patent-chinese-1
+  group: chinese
+  review_status: pending
+  number: ZL 2024 1 1527641.2
+  title:
+    en: 一种沥青路面集料剥落评价及松散趋势度量方法
+    zh: 一种沥青路面集料剥落评价及松散趋势度量方法
+  title_emphasis:
+    en: false
+    zh: false
+  year: '2025'
+  role:
+    en: 1st inventor
+    zh: 第1发明人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 1
+  status: null
+  jurisdiction: CN
+- id: patent-chinese-2
+  group: chinese
+  review_status: pending
+  number: ZL 2017 8 0036525.2
+  title:
+    en: 一种基于舒适度的自动驾驶行驶规划方法
+    zh: 一种基于舒适度的自动驾驶行驶规划方法
+  title_emphasis:
+    en: false
+    zh: false
+  year: '2021'
+  role:
+    en: 2nd inventor
+    zh: 第2发明人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 2
+  status: null
+  jurisdiction: CN
+- id: patent-chinese-3
+  group: chinese
+  review_status: pending
+  number: ZL 2024 1 1721196.3
+  title:
+    en: 一种基于物流车辆数据的大规模路面性能劣化跟踪方法
+    zh: 一种基于物流车辆数据的大规模路面性能劣化跟踪方法
+  title_emphasis:
+    en: false
+    zh: false
+  year: '2025'
+  role:
+    en: 4th inventor
+    zh: 第4发明人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 4
+  status: null
+  jurisdiction: CN
+- id: patent-chinese-4
+  group: chinese
+  review_status: pending
+  number: ZL 2021 1 0215728.6
+  title:
+    en: 一种基于关联规则分析的道路深层病害预警方法
+    zh: 一种基于关联规则分析的道路深层病害预警方法
+  title_emphasis:
+    en: false
+    zh: false
+  year: '2023'
+  role:
+    en: 3rd inventor
+    zh: 第3发明人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 3
+  status: null
+  jurisdiction: CN
+- id: patent-chinese-5
+  group: chinese
+  review_status: pending
+  number: ZL 2016 8 0085639.1
+  title:
+    en: 一种基于舒适度的自动驾驶车速控制方法 (PCT)
+    zh: 一种基于舒适度的自动驾驶车速控制方法 (PCT)
+  title_emphasis:
+    en: false
+    zh: false
+  year: '2021'
+  role:
+    en: 3rd inventor
+    zh: 第3发明人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 3
+  status: null
+  jurisdiction: CN

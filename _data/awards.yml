@@ -1,0 +1,501 @@
+- id: award-science-1
+  group: science
+  review_status: pending
+  year: '2025'
+  name:
+    en: Shaanxi Provincial Science and Technology Progress Award
+    zh: 陕西省科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Second Prize
+    zh: 二等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中共陕西省委、陕西省人民政府
+    zh: 中共陕西省委、陕西省人民政府
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 5th Contributor
+    zh: 第5完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 5
+- id: award-science-2
+  group: science
+  review_status: pending
+  year: '2025'
+  name:
+    en: China Highway Construction Industry Association Science and Technology Progress Award
+    zh: 中国公路建设行业协会科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Special Prize
+    zh: 特等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中国公路建设行业协会
+    zh: 中国公路建设行业协会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 5th Contributor
+    zh: 第5完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 5
+- id: award-science-3
+  group: science
+  review_status: pending
+  year: '2025'
+  name:
+    en: China ITS Association S&T Progress Award
+    zh: 中国智能交通协会科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Second Prize
+    zh: 二等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中国智能交通协会
+    zh: 中国智能交通协会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 3rd Contributor
+    zh: 第3完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 3
+- id: award-science-4
+  group: science
+  review_status: pending
+  year: '2024'
+  name:
+    en: China Highway Association S&T Progress Award
+    zh: 中国公路学会科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中国公路学会
+    zh: 中国公路学会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 6th Contributor
+    zh: 第6完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 6
+- id: award-science-5
+  group: science
+  review_status: pending
+  year: '2024'
+  name:
+    en: China Highway Association S&T Progress Award
+    zh: 中国公路学会科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Second Prize
+    zh: 二等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中国公路学会
+    zh: 中国公路学会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 5th Contributor
+    zh: 第5完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 5
+- id: award-science-6
+  group: science
+  review_status: pending
+  year: '2020'
+  name:
+    en: Shanghai Municipal Science and Technology Progress Award
+    zh: 上海市科学技术进步奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 上海市人民政府
+    zh: 上海市人民政府
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 13th Contributor
+    zh: 第13完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 13
+- id: award-science-7
+  group: science
+  review_status: pending
+  year: '2020'
+  name:
+    en: China CIIF Innovation Leading Award
+    zh: 中国国际工业博览会创新引领奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: —
+    zh: —
+  level_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: 中国国际工业博览会
+    zh: 中国国际工业博览会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: Contributor
+    zh: 完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-science-8
+  group: science
+  review_status: pending
+  year: '2019'
+  name:
+    en: China Industry-University-Research Cooperation Innovation Award
+    zh: 中国产学研合作促进会创新奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Second Prize
+    zh: 二等奖
+  level_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: 中国产学研合作促进会
+    zh: 中国产学研合作促进会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 9th Contributor
+    zh: 第9完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 9
+- id: award-science-9
+  group: science
+  review_status: pending
+  year: '2020'
+  name:
+    en: China Invention Association Innovation Award
+    zh: 中国发明协会创新奖
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Gold Award
+    zh: 金奖
+  level_emphasis:
+    en: true
+    zh: true
+  organization:
+    en: 中国发明协会
+    zh: 中国发明协会
+  organization_emphasis:
+    en: false
+    zh: false
+  role:
+    en: Contributor
+    zh: 完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-competition-1
+  group: competition
+  review_status: pending
+  year: '2023'
+  name:
+    en: 首届"兴智杯"全国人工智能创新应用大赛
+    zh: 首届"兴智杯"全国人工智能创新应用大赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  role:
+    en: 2nd contributor
+    zh: 第2完成人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 2
+- id: award-competition-2
+  group: competition
+  review_status: pending
+  year: '2023'
+  name:
+    en: CCF大数据与计算智能大赛
+    zh: CCF大数据与计算智能大赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  role:
+    en: 1st contributor
+    zh: 第1完成人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 1
+- id: award-competition-3
+  group: competition
+  review_status: pending
+  year: '2024'
+  name:
+    en: 2024高等院校发明选拔赛
+    zh: 2024高等院校发明选拔赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Gold Award
+    zh: 金奖
+  level_emphasis:
+    en: true
+    zh: true
+  role:
+    en: 2nd contributor
+    zh: 第2完成人
+  role_emphasis:
+    en: false
+    zh: false
+  rank: 2
+- id: award-competition-4
+  group: competition
+  review_status: pending
+  year: '2024'
+  name:
+    en: 第二届"上港杯"长三角智能交通创新技术应用大赛
+    zh: 第二届"上港杯"长三角智能交通创新技术应用大赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: Second Prize
+    zh: 二等奖
+  level_emphasis:
+    en: false
+    zh: false
+  role:
+    en: 1st contributor
+    zh: 第1完成人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 1
+- id: award-competition-5
+  group: competition
+  review_status: pending
+  year: '2020'
+  name:
+    en: 第二届长三角数据开放创新应用大赛
+    zh: 第二届长三角数据开放创新应用大赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  role:
+    en: 1st contributor
+    zh: 第1完成人
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 1
+- id: award-competition-6
+  group: competition
+  review_status: pending
+  year: '2016'
+  name:
+    en: 第十一届全国大学生交通科技大赛
+    zh: 第十一届全国大学生交通科技大赛
+  name_emphasis:
+    en: false
+    zh: false
+  level:
+    en: First Prize
+    zh: 一等奖
+  level_emphasis:
+    en: true
+    zh: true
+  role:
+    en: 1st student
+    zh: 第1学生
+  role_emphasis:
+    en: true
+    zh: true
+  rank: 1
+- id: award-honor-1
+  group: honor
+  review_status: pending
+  year: '2023'
+  name:
+    en: Shanghai Outstanding Graduate (2023 cohort)
+    zh: 上海市优秀毕业生（2023届）
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: Shanghai Municipal Education Commission
+    zh: 上海市教育委员会
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-honor-2
+  group: honor
+  review_status: pending
+  year: '2023'
+  name:
+    en: Outstanding Doctoral Dissertation, Tongji University
+    zh: 同济大学优秀博士学位论文
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: Tongji University
+    zh: 同济大学
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-honor-3
+  group: honor
+  review_status: pending
+  year: 2023–2026
+  name:
+    en: Youth Committee Member, World Transportation Congress (WTC)
+    zh: 世界交通运输大会（WTC）青年委员会委员
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: WTC Executive Committee
+    zh: WTC执行委员会
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-honor-4
+  group: honor
+  review_status: pending
+  year: '2021'
+  name:
+    en: National Government Scholarship for Overseas Study (CSC)
+    zh: 国家公派留学奖学金（CSC）
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: 国家留学基金委
+    zh: 国家留学基金委
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-honor-5
+  group: honor
+  review_status: pending
+  year: '2020'
+  name:
+    en: National Scholarship for Ph.D. Students
+    zh: 博士研究生国家奖学金
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: Ministry of Education, China
+    zh: 中华人民共和国教育部
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null
+- id: award-honor-6
+  group: honor
+  review_status: pending
+  year: '2020'
+  name:
+    en: Outstanding Student Pacesetter, Tongji University
+    zh: 同济大学优秀学生标兵
+  name_emphasis:
+    en: false
+    zh: false
+  organization:
+    en: Tongji University
+    zh: 同济大学
+  organization_emphasis:
+    en: false
+    zh: false
+  rank: null

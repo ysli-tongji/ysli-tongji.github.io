@@ -18,3 +18,16 @@ for image in soup.select('.pub-a-card img'):
  if not src.startswith('https://'):assert (page.parent/src.lstrip('/')).exists(),src
 assert not soup.find(string=lambda s:s and '{% include' in s)
 print('PASS: 14论文卡片、4新闻卡片、双语合作表格各12行、关键锚点、本地图片、模板无残留')
+
+# Migration regression: compare all award/patent cells with accepted preview.
+import json
+actual=[]
+for target in ['-awards--honors','-patents']:
+ for el in soup.find(id=target).next_siblings:
+  if getattr(el,'name',None)=='h1':break
+  if hasattr(el,'select'):
+   for table in el.select('table'):
+    actual.append([[c.get_text(' ',strip=True) for c in row.select('th,td')] for row in table.select('tr')])
+expected=json.loads(Path(__file__).with_name('awards-patents-baseline.json').read_text())
+assert actual==expected,'Award/patent migration altered visible table content'
+print('PASS: all bilingual award/patent table cells match accepted preview')

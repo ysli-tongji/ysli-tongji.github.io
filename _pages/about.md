@@ -183,30 +183,18 @@ redirect_from:
 
 | Year | Award | Level | Organization | Role |
 |------|-------|-------|--------------|------|
-| 2025 | Shaanxi Provincial Science and Technology Progress Award | **Second Prize** | 中共陕西省委、陕西省人民政府 | 5th Contributor |
-| 2025 | China Highway Construction Industry Association Science and Technology Progress Award | **Special Prize** | 中国公路建设行业协会 | 5th Contributor |
-| 2025 | China ITS Association S&T Progress Award | **Second Prize** | 中国智能交通协会 | 3rd Contributor |
-| 2024 | China Highway Association S&T Progress Award | **First Prize** | 中国公路学会 | 6th Contributor |
-| 2024 | China Highway Association S&T Progress Award | **Second Prize** | 中国公路学会 | 5th Contributor |
-| 2020 | Shanghai Municipal Science and Technology Progress Award | **First Prize** | 上海市人民政府 | 13th Contributor |
-| 2020 | China CIIF Innovation Leading Award | — | 中国国际工业博览会 | Contributor |
-| 2019 | China Industry-University-Research Cooperation Innovation Award | Second Prize | 中国产学研合作促进会 | 9th Contributor |
-| 2020 | China Invention Association Innovation Award | **Gold Award** | 中国发明协会 | Contributor |
+{%- assign entries = site.data.awards | where: "group", "science" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.level_emphasis.en %}**{% endif %}{{ entry.level.en }}{% if entry.level_emphasis.en %}**{% endif %} | {% if entry.organization_emphasis.en %}**{% endif %}{{ entry.organization.en }}{% if entry.organization_emphasis.en %}**{% endif %} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 年份 | 奖项 | 等级 | 授予单位 | 角色 |
 |------|-------|-------|--------------|------|
-| 2025 | 陕西省科学技术进步奖 | **二等奖** | 中共陕西省委、陕西省人民政府 | 第5完成人 |
-| 2025 | 中国公路建设行业协会科学技术进步奖 | **特等奖** | 中国公路建设行业协会 | 第5完成人 |
-| 2025 | 中国智能交通协会科学技术进步奖 | **二等奖** | 中国智能交通协会 | 第3完成人 |
-| 2024 | 中国公路学会科学技术进步奖 | **一等奖** | 中国公路学会 | 第6完成人 |
-| 2024 | 中国公路学会科学技术进步奖 | **二等奖** | 中国公路学会 | 第5完成人 |
-| 2020 | 上海市科学技术进步奖 | **一等奖** | 上海市人民政府 | 第13完成人 |
-| 2020 | 中国国际工业博览会创新引领奖 | — | 中国国际工业博览会 | 完成人 |
-| 2019 | 中国产学研合作促进会创新奖 | 二等奖 | 中国产学研合作促进会 | 第9完成人 |
-| 2020 | 中国发明协会创新奖 | **金奖** | 中国发明协会 | 完成人 |
+{%- assign entries = site.data.awards | where: "group", "science" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.level_emphasis.zh %}**{% endif %}{{ entry.level.zh }}{% if entry.level_emphasis.zh %}**{% endif %} | {% if entry.organization_emphasis.zh %}**{% endif %}{{ entry.organization.zh }}{% if entry.organization_emphasis.zh %}**{% endif %} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
+{%- endfor %}
 
 </div>
 
@@ -216,24 +204,18 @@ redirect_from:
 
 | Year | Competition | Award | Role |
 |------|-------------|-------|------|
-| 2023 | 首届"兴智杯"全国人工智能创新应用大赛 | **First Prize** | **2nd contributor** |
-| 2023 | CCF大数据与计算智能大赛 | **First Prize** | **1st contributor** |
-| 2024 | 2024高等院校发明选拔赛 | **Gold Award** | 2nd contributor |
-| 2024 | 第二届"上港杯"长三角智能交通创新技术应用大赛 | Second Prize | **1st contributor** |
-| 2020 | 第二届长三角数据开放创新应用大赛 | **First Prize** | **1st contributor** |
-| 2016 | 第十一届全国大学生交通科技大赛 | **First Prize** | **1st student** |
+{%- assign entries = site.data.awards | where: "group", "competition" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.level_emphasis.en %}**{% endif %}{{ entry.level.en }}{% if entry.level_emphasis.en %}**{% endif %} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 年份 | 竞赛 | 奖项 | 角色 |
 |------|-------------|-------|------|
-| 2023 | 首届"兴智杯"全国人工智能创新应用大赛 | **一等奖** | **第2完成人** |
-| 2023 | CCF大数据与计算智能大赛 | **一等奖** | **第1完成人** |
-| 2024 | 2024高等院校发明选拔赛 | **金奖** | 第2完成人 |
-| 2024 | 第二届"上港杯"长三角智能交通创新技术应用大赛 | 二等奖 | **第1完成人** |
-| 2020 | 第二届长三角数据开放创新应用大赛 | **一等奖** | **第1完成人** |
-| 2016 | 第十一届全国大学生交通科技大赛 | **一等奖** | **第1学生** |
+{%- assign entries = site.data.awards | where: "group", "competition" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.level_emphasis.zh %}**{% endif %}{{ entry.level.zh }}{% if entry.level_emphasis.zh %}**{% endif %} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
+{%- endfor %}
 
 </div>
 
@@ -243,24 +225,18 @@ redirect_from:
 
 | Year | Honor | Organization |
 |------|-------|--------------|
-| 2023 | Shanghai Outstanding Graduate (2023 cohort) | Shanghai Municipal Education Commission |
-| 2023 | Outstanding Doctoral Dissertation, Tongji University | Tongji University |
-| 2023–2026 | Youth Committee Member, World Transportation Congress (WTC) | WTC Executive Committee |
-| 2021 | National Government Scholarship for Overseas Study (CSC) | 国家留学基金委 |
-| 2020 | National Scholarship for Ph.D. Students | Ministry of Education, China |
-| 2020 | Outstanding Student Pacesetter, Tongji University | Tongji University |
+{%- assign entries = site.data.awards | where: "group", "honor" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.organization_emphasis.en %}**{% endif %}{{ entry.organization.en }}{% if entry.organization_emphasis.en %}**{% endif %} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 年份 | 荣誉 | 授予单位 |
 |------|-------|--------------|
-| 2023 | 上海市优秀毕业生（2023届） | 上海市教育委员会 |
-| 2023 | 同济大学优秀博士学位论文 | 同济大学 |
-| 2023–2026 | 世界交通运输大会（WTC）青年委员会委员 | WTC执行委员会 |
-| 2021 | 国家公派留学奖学金（CSC） | 国家留学基金委 |
-| 2020 | 博士研究生国家奖学金 | 中华人民共和国教育部 |
-| 2020 | 同济大学优秀学生标兵 | 同济大学 |
+{%- assign entries = site.data.awards | where: "group", "honor" %}{% for entry in entries %}
+| {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.organization_emphasis.zh %}**{% endif %}{{ entry.organization.zh }}{% if entry.organization_emphasis.zh %}**{% endif %} |
+{%- endfor %}
 
 </div>
 
@@ -274,18 +250,18 @@ redirect_from:
 
 | Patent No. | Title | Country | Year | Role |
 |-----------|-------|---------|------|------|
-| US 11,447,150 B2 | Comfort-based self-driving planning method | 🇺🇸 USA | 2022 | **2nd inventor** |
-| GB2569750 | Comfort-based self-driving planning method | 🇬🇧 UK | 2021 | **2nd inventor** |
-| GB2589272 | A method for creating a prediction model of driving comfort | 🇬🇧 UK | 2021 | **2nd inventor** |
+{%- assign entries = site.data.patents | where: "group", "international" %}{% for entry in entries %}
+| {{ entry.number }} | {% if entry.title_emphasis.en %}**{% endif %}{{ entry.title.en }}{% if entry.title_emphasis.en %}**{% endif %} | {% if entry.country_emphasis.en %}**{% endif %}{{ entry.country.en }}{% if entry.country_emphasis.en %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 专利号 | 题目 | 国家 | 年份 | 角色 |
 |-----------|-------|---------|------|------|
-| US 11,447,150 B2 | 基于舒适度的自动驾驶规划方法 | 🇺🇸 美国 | 2022 | **第2发明人** |
-| GB2569750 | 基于舒适度的自动驾驶规划方法 | 🇬🇧 英国 | 2021 | **第2发明人** |
-| GB2589272 | 一种驾驶舒适度预测模型构建方法 | 🇬🇧 英国 | 2021 | **第2发明人** |
+{%- assign entries = site.data.patents | where: "group", "international" %}{% for entry in entries %}
+| {{ entry.number }} | {% if entry.title_emphasis.zh %}**{% endif %}{{ entry.title.zh }}{% if entry.title_emphasis.zh %}**{% endif %} | {% if entry.country_emphasis.zh %}**{% endif %}{{ entry.country.zh }}{% if entry.country_emphasis.zh %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
+{%- endfor %}
 
 </div>
 
@@ -295,30 +271,26 @@ redirect_from:
 
 | Patent No. | Title | Year | Role |
 |-----------|-------|------|------|
-| ZL 2024 1 1527641.2 | 一种沥青路面集料剥落评价及松散趋势度量方法 | 2025 | **1st inventor** |
-| ZL 2017 8 0036525.2 | 一种基于舒适度的自动驾驶行驶规划方法 | 2021 | **2nd inventor** |
-| ZL 2024 1 1721196.3 | 一种基于物流车辆数据的大规模路面性能劣化跟踪方法 | 2025 | 4th inventor |
-| ZL 2021 1 0215728.6 | 一种基于关联规则分析的道路深层病害预警方法 | 2023 | 3rd inventor |
-| ZL 2016 8 0085639.1 | 一种基于舒适度的自动驾驶车速控制方法 (PCT) | 2021 | 3rd inventor |
+{%- assign entries = site.data.patents | where: "group", "chinese" %}{% for entry in entries %}
+| {{ entry.number }} | {% if entry.title_emphasis.en %}**{% endif %}{{ entry.title.en }}{% if entry.title_emphasis.en %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 专利号 | 题目 | 年份 | 角色 |
 |-----------|-------|------|------|
-| ZL 2024 1 1527641.2 | 一种沥青路面集料剥落评价及松散趋势度量方法 | 2025 | **第1发明人** |
-| ZL 2017 8 0036525.2 | 一种基于舒适度的自动驾驶行驶规划方法 | 2021 | **第2发明人** |
-| ZL 2024 1 1721196.3 | 一种基于物流车辆数据的大规模路面性能劣化跟踪方法 | 2025 | 第4发明人 |
-| ZL 2021 1 0215728.6 | 一种基于关联规则分析的道路深层病害预警方法 | 2023 | 第3发明人 |
-| ZL 2016 8 0085639.1 | 一种基于舒适度的自动驾驶车速控制方法 (PCT) | 2021 | 第3发明人 |
+{%- assign entries = site.data.patents | where: "group", "chinese" %}{% for entry in entries %}
+| {{ entry.number }} | {% if entry.title_emphasis.zh %}**{% endif %}{{ entry.title.zh }}{% if entry.title_emphasis.zh %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
+{%- endfor %}
 
 </div>
 
 <div class="i18n-en-block" markdown="1">
-*Total: 10 Chinese invention patents, 1 US patent, 2 UK patents.*
+*Total: {{ site.data.patent_summary.counts.CN }} Chinese invention patents, {{ site.data.patent_summary.counts.US }} US patent, {{ site.data.patent_summary.counts.GB }} UK patents.*
 </div>
 <div class="i18n-zh-block" markdown="1">
-*共计：中国发明专利10项，美国专利1项，英国专利2项。*
+*共计：中国发明专利{{ site.data.patent_summary.counts.CN }}项，美国专利{{ site.data.patent_summary.counts.US }}项，英国专利{{ site.data.patent_summary.counts.GB }}项。*
 </div>
 
 ---
