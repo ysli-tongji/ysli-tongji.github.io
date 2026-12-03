@@ -295,3 +295,9 @@ button.lang-switcher {
 .page__content .student-card p,.page__content .student-card li { font-size:1rem; }
 .student-card__links { display:flex; flex-wrap:wrap; gap:.8rem; }
 @media(max-width:650px) { .student-grid { grid-template-columns:1fr; } }
+
+// Keep section headings visible beneath the fixed navigation.
+.page__content h1[id], .page__content h2[id], .page__content .anchor[id] {
+  scroll-margin-top: 100px;
+}
+.page__content table { font-size: .875rem; line-height: 1.55; }

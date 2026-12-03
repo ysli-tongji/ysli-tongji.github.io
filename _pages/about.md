@@ -120,6 +120,14 @@ redirect_from:
 @media(max-width:650px){.page__content .pub-a-list .pub-a-card{grid-template-columns:minmax(0,36%) minmax(0,1fr);gap:10px;align-items:start;padding:12px 3px}.page__content .pub-title{font-size:.86rem}.page__content .pub-journal,.page__content .pub-authors,.page__content .a-feature{font-size:.71rem}.page__content .a-year{font-size:.59rem;left:-2px;top:.24rem}}
 .page__content .pub-citations {font-variant-numeric:tabular-nums;white-space:nowrap;color:#516477}
 .page__content .pub-citation-source{font-size:.78rem;color:#516477;margin:.1rem 0 .6rem}
+
+/* Consistent readable metadata across desktop and mobile. */
+.page__content .pub-a-list .pub-authors,
+.page__content .pub-a-list .pub-journal,
+.page__content .pub-a-list .a-feature,
+.page__content .pub-a-list .pub-notes {font-size:.875rem;line-height:1.55}
+.page__content .pub-a-list .pub-title {font-size:1.1rem;line-height:1.4}
+.page__content .pub-a-list .a-year {font-size:.875rem}
 </style>
 
 <h2 id="selected-first-corresponding"><span class="i18n-en">Selected First / Corresponding Author Papers</span><span class="i18n-zh">第一/通讯作者精选论文</span></h2>
@@ -134,7 +142,7 @@ redirect_from:
 
 | Year | Title | Journal | Role |
 |------|-------|---------|------|
-{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" %}{% for paper in collaborative_papers %}
+{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" | sort: "issue_year" | reverse %}{% for paper in collaborative_papers %}
 | {{ paper.issue_year }} | {% include publication-new.html paper=paper %}{% if paper.doi %}[{{ paper.title_original }}](https://doi.org/{{ paper.doi }}){% else %}{{ paper.title_original }}{% endif %} | *{{ paper.venue }}* | {{ paper.role.en }} |
 {%- endfor %}
 
@@ -143,7 +151,7 @@ redirect_from:
 
 | 年份 | 题目 | 期刊 | 角色 |
 |------|-------|---------|------|
-{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" %}{% for paper in collaborative_papers %}
+{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" | sort: "issue_year" | reverse %}{% for paper in collaborative_papers %}
 | {{ paper.issue_year }} | {% include publication-new.html paper=paper %}{% if paper.doi %}[{{ paper.title_original }}](https://doi.org/{{ paper.doi }}){% else %}{{ paper.title_original }}{% endif %} | *{{ paper.venue }}* | {{ paper.role.zh }} |
 {%- endfor %}
 
@@ -183,7 +191,7 @@ redirect_from:
 
 | Year | Award | Level | Organization | Role |
 |------|-------|-------|--------------|------|
-{%- assign entries = site.data.awards | where: "group", "science" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "science" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.level_emphasis.en %}**{% endif %}{{ entry.level.en }}{% if entry.level_emphasis.en %}**{% endif %} | {% if entry.organization_emphasis.en %}**{% endif %}{{ entry.organization.en }}{% if entry.organization_emphasis.en %}**{% endif %} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
 {%- endfor %}
 
@@ -192,7 +200,7 @@ redirect_from:
 
 | 年份 | 奖项 | 等级 | 授予单位 | 角色 |
 |------|-------|-------|--------------|------|
-{%- assign entries = site.data.awards | where: "group", "science" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "science" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.level_emphasis.zh %}**{% endif %}{{ entry.level.zh }}{% if entry.level_emphasis.zh %}**{% endif %} | {% if entry.organization_emphasis.zh %}**{% endif %}{{ entry.organization.zh }}{% if entry.organization_emphasis.zh %}**{% endif %} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
 {%- endfor %}
 
@@ -204,7 +212,7 @@ redirect_from:
 
 | Year | Competition | Award | Role |
 |------|-------------|-------|------|
-{%- assign entries = site.data.awards | where: "group", "competition" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "competition" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.level_emphasis.en %}**{% endif %}{{ entry.level.en }}{% if entry.level_emphasis.en %}**{% endif %} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
 {%- endfor %}
 
@@ -213,7 +221,7 @@ redirect_from:
 
 | 年份 | 竞赛 | 奖项 | 角色 |
 |------|-------------|-------|------|
-{%- assign entries = site.data.awards | where: "group", "competition" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "competition" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.level_emphasis.zh %}**{% endif %}{{ entry.level.zh }}{% if entry.level_emphasis.zh %}**{% endif %} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
 {%- endfor %}
 
@@ -225,7 +233,7 @@ redirect_from:
 
 | Year | Honor | Organization |
 |------|-------|--------------|
-{%- assign entries = site.data.awards | where: "group", "honor" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "honor" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.en %}**{% endif %}{{ entry.name.en }}{% if entry.name_emphasis.en %}**{% endif %} | {% if entry.organization_emphasis.en %}**{% endif %}{{ entry.organization.en }}{% if entry.organization_emphasis.en %}**{% endif %} |
 {%- endfor %}
 
@@ -234,7 +242,7 @@ redirect_from:
 
 | 年份 | 荣誉 | 授予单位 |
 |------|-------|--------------|
-{%- assign entries = site.data.awards | where: "group", "honor" %}{% for entry in entries %}
+{%- assign entries = site.data.awards | where: "group", "honor" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.year }} | {% if entry.name_emphasis.zh %}**{% endif %}{{ entry.name.zh }}{% if entry.name_emphasis.zh %}**{% endif %} | {% if entry.organization_emphasis.zh %}**{% endif %}{{ entry.organization.zh }}{% if entry.organization_emphasis.zh %}**{% endif %} |
 {%- endfor %}
 
@@ -250,7 +258,7 @@ redirect_from:
 
 | Patent No. | Title | Country | Year | Role |
 |-----------|-------|---------|------|------|
-{%- assign entries = site.data.patents | where: "group", "international" %}{% for entry in entries %}
+{%- assign entries = site.data.patents | where: "group", "international" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.number }} | {% if entry.title_emphasis.en %}**{% endif %}{{ entry.title.en }}{% if entry.title_emphasis.en %}**{% endif %} | {% if entry.country_emphasis.en %}**{% endif %}{{ entry.country.en }}{% if entry.country_emphasis.en %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
 {%- endfor %}
 
@@ -259,7 +267,7 @@ redirect_from:
 
 | 专利号 | 题目 | 国家 | 年份 | 角色 |
 |-----------|-------|---------|------|------|
-{%- assign entries = site.data.patents | where: "group", "international" %}{% for entry in entries %}
+{%- assign entries = site.data.patents | where: "group", "international" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.number }} | {% if entry.title_emphasis.zh %}**{% endif %}{{ entry.title.zh }}{% if entry.title_emphasis.zh %}**{% endif %} | {% if entry.country_emphasis.zh %}**{% endif %}{{ entry.country.zh }}{% if entry.country_emphasis.zh %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
 {%- endfor %}
 
@@ -271,7 +279,7 @@ redirect_from:
 
 | Patent No. | Title | Year | Role |
 |-----------|-------|------|------|
-{%- assign entries = site.data.patents | where: "group", "chinese" %}{% for entry in entries %}
+{%- assign entries = site.data.patents | where: "group", "chinese" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.number }} | {% if entry.title_emphasis.en %}**{% endif %}{{ entry.title.en }}{% if entry.title_emphasis.en %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.en %}**{% endif %}{{ entry.role.en }}{% if entry.role_emphasis.en %}**{% endif %} |
 {%- endfor %}
 
@@ -280,7 +288,7 @@ redirect_from:
 
 | 专利号 | 题目 | 年份 | 角色 |
 |-----------|-------|------|------|
-{%- assign entries = site.data.patents | where: "group", "chinese" %}{% for entry in entries %}
+{%- assign entries = site.data.patents | where: "group", "chinese" | sort: "year" | reverse %}{% for entry in entries %}
 | {{ entry.number }} | {% if entry.title_emphasis.zh %}**{% endif %}{{ entry.title.zh }}{% if entry.title_emphasis.zh %}**{% endif %} | {{ entry.year }} | {% if entry.role_emphasis.zh %}**{% endif %}{{ entry.role.zh }}{% if entry.role_emphasis.zh %}**{% endif %} |
 {%- endfor %}
 
