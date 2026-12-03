@@ -56,92 +56,27 @@ In student training, I have supervised undergraduate and graduate students who w
 <div class="i18n-en-block" markdown="1">
 
 <div class="news-feature-grid">
-  <article class="news-card news-card--highlight">
-    <div class="news-card__meta">
-      <span class="news-card__date">May 2026</span>
-      <span class="news-card__tag">ESI Highly Cited Paper</span>
-    </div>
-    <h2>Our Automation in Construction paper recognized as an ESI Highly Cited Paper</h2>
-    <p>
-      Our paper <strong>"Aggregate-level 3D analysis of asphalt pavement deterioration using laser scanning and vision transformer"</strong>
-      has been selected as an <strong>ESI Highly Cited Paper</strong> in the May 2026 update. Published in <em>Automation in Construction</em>, the study uses laser scanning and vision transformer models to characterize asphalt pavement deterioration at the aggregate level, and is now ranked among the top 1% of papers in its ESI field and publication year by citations.
-    </p>
-    <div class="news-card__links">
-      <a href="https://doi.org/10.1016/j.autcon.2025.106380">DOI</a>
-    </div>
-  </article>
-  <article class="news-card">
-    <div class="news-card__meta">
-      <span class="news-card__date">2026</span>
-      <span class="news-card__tag">Findings of ACL 2026</span>
-    </div>
-    <h2>UniCM published in Findings of ACL 2026</h2>
-    <p>
-      Our collaborative paper <strong>"UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding"</strong> was published in <strong>Findings of ACL 2026</strong>. Developed with collaborators including <strong>Prof. Zhijie Deng</strong> from Shanghai Jiao Tong University, the work proposes a unified consistency-model framework for both multimodal generation and understanding, enabling efficient text-to-image and image-to-text modeling with substantially reduced sampling cost.
-    </p>
-    <div class="news-card__links">
-      <a href="https://aclanthology.org/2026.findings-acl.906/">ACL Anthology</a>
-    </div>
-  </article>
+  {% assign featured_news = site.data.news | where: "featured", true %}{% for item in featured_news %}{% include news-card.html lang="en" %}{% endfor %}
 </div>
 
 ### More Updates
 
-- *2025.10* &nbsp;🎉 Two Chinese invention patents authorized (ZL 2024 1 1527641.2; ZL 2024 1 1721196.3).
-- *2025.06* &nbsp; Paper "Unsupervised pavement rutting detection using structured light and area-based deep learning" published in ***Automation in Construction*** (SCI Q1).
-- *2025.04* &nbsp; Featured in China Transport News (中国交通报) on AI road inspection technology.
-- *2025.03* &nbsp; Paper "Aggregate-level 3D analysis of asphalt pavement deterioration" published in ***Automation in Construction*** (SCI Q1).
-- *2024.12* &nbsp;🏆 Won the China ITS Association Science and Technology Award (Second Prize, 3rd contributor).
-- *2024.12* &nbsp;🏆 Won the China Highway Association Science and Technology Progress Award — **First Prize** (2024) and **Second Prize** (2024).
-- *2024.10* &nbsp;🥇 Won the **Gold Award** at the 2024 Higher Education Invention Selection Competition (2nd contributor).
-- *2023.12* &nbsp; Appointed as **Youth Committee Member** of the World Transportation Congress (WTC), 2023–2026.
-- *2023.06* &nbsp;🏅 Awarded **Shanghai Outstanding Graduate** (2023 cohort) by Shanghai Municipal Education Commission.
-- *2023.01* &nbsp;🏅 Awarded **Outstanding Doctoral Dissertation** of Tongji University (2023).
+{% assign updates = site.data.news | where: "featured", false %}{% for item in updates %}
+- {{ item.text.en }}
+{% endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 <div class="news-feature-grid">
-  <article class="news-card news-card--highlight">
-    <div class="news-card__meta">
-      <span class="news-card__date">2026.05</span>
-      <span class="news-card__tag">ESI 高被引论文</span>
-    </div>
-    <h2>发表于 Automation in Construction 的论文入选 ESI 高被引论文</h2>
-    <p>
-      我们发表于 <em>Automation in Construction</em> 的论文<strong>《Aggregate-level 3D analysis of asphalt pavement deterioration using laser scanning and vision transformer》</strong>在 2026 年 5 月 ESI 更新中入选<strong>高被引论文</strong>。该研究融合激光扫描与视觉 Transformer 模型，从集料尺度刻画沥青路面劣化过程，论文被引表现进入同学科、同发表年度全球前 1%。
-    </p>
-    <div class="news-card__links">
-      <a href="https://doi.org/10.1016/j.autcon.2025.106380">DOI</a>
-    </div>
-  </article>
-  <article class="news-card">
-    <div class="news-card__meta">
-      <span class="news-card__date">2026</span>
-      <span class="news-card__tag">Findings of ACL 2026</span>
-    </div>
-    <h2>合作论文 UniCM 发表于 Findings of ACL 2026</h2>
-    <p>
-      合作论文<strong>《UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding》</strong>发表于 <strong>Findings of ACL 2026</strong>。该工作与上海交通大学<strong>邓志杰</strong>老师等合作者共同完成，提出面向多模态生成与理解的一致性模型统一框架，在文本生成图像、图像生成文本等任务中兼顾生成质量与推理效率，显著降低采样开销。
-    </p>
-    <div class="news-card__links">
-      <a href="https://aclanthology.org/2026.findings-acl.906/">ACL Anthology</a>
-    </div>
-  </article>
+  {% assign featured_news = site.data.news | where: "featured", true %}{% for item in featured_news %}{% include news-card.html lang="zh" %}{% endfor %}
 </div>
 
 ### 更多动态
 
-- *2025.10* &nbsp;🎉 两项中国发明专利授权（ZL 2024 1 1527641.2；ZL 2024 1 1721196.3）。
-- *2025.06* &nbsp; 论文《基于结构光与区域深度学习的无监督路面车辙检测》发表于《建设自动化》（SCI Q1）。
-- *2025.04* &nbsp; 受《中国交通报》专题报道，主题为 AI 智能道路检测技术。
-- *2025.03* &nbsp; 论文《基于激光扫描与视觉变换器的沥青路面劣化集料级三维分析》发表于《建设自动化》（SCI Q1）。
-- *2024.12* &nbsp;🏆 荣获中国智能交通协会科学技术奖**二等奖**（第3完成人）。
-- *2024.12* &nbsp;🏆 荣获中国公路学会科学技术进步奖**一等奖**（2024）及**二等奖**（2024）。
-- *2024.10* &nbsp;🥇 荣获2024年高等院校发明选拔赛**金奖**（第2完成人）。
-- *2023.12* &nbsp; 当选世界交通运输大会（WTC）**青年委员会委员**，任期2023–2026年。
-- *2023.06* &nbsp;🏅 荣获**上海市优秀毕业生**称号（2023届，上海市教育委员会）。
-- *2023.01* &nbsp;🏅 荣获同济大学**优秀博士学位论文**奖（2023年）。
+{% assign updates = site.data.news | where: "featured", false %}{% for item in updates %}
+- {{ item.text.zh }}
+{% endfor %}
 
 </div>
 
@@ -207,58 +142,7 @@ In student training, I have supervised undergraduate and graduate students who w
 
 <p class="pub-citation-source"><span class="i18n-en">Google Scholar, checked 30 Nov 2026. — = citation count not displayed.</span><span class="i18n-zh">引用数据：Google Scholar（2026 年 11 月 30 日核对）。「—」表示未显示引用次数。</span></p>
 <div class="pub-a-list">
-<article class="pub-a-card" id="publication-hyperspectral">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Combines material-sensitive spectra and surface texture to assess pavement skid resistance." src="/images/papers/hyperspectral.webp" loading="lazy"></button><span class="a-year">2026</span></figure><div class="pub-copy"><div class="pub-journal">Construction and Building Materials</div><h3 class="pub-title"><span class="pub-new" data-new-until="2027-01-01" aria-label="New publication"><span aria-hidden="true">🔥</span> NEW</span><a href="https://doi.org/10.1016/j.conbuildmat.2026.147434">Spectral-texture coupled deep learning framework for pavement skid resistance assessment using hyperspectral imagery</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Zihang Weng, Chenglong Liu, Lunpeng Li, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1016/j.conbuildmat.2026.147434" title="Google Scholar · 2026-11-30 · Cited by not displayed / 未显示被引次数"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">—</span></span></div><p class="a-feature"><span class="i18n-zh">把材料光谱和表面纹理联合起来，评估路面抗滑性能。</span><span class="i18n-en">Combines material-sensitive spectra and surface texture to assess pavement skid resistance.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-maintenance-graph">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Uses spatio-temporal distress patterns to delineate routine maintenance zones." src="/images/papers/maintenance-graph.webp" loading="lazy"></button><span class="a-year">2026</span></figure><div class="pub-copy"><div class="pub-journal">International Journal of Pavement Engineering</div><h3 class="pub-title"><span class="pub-new" data-new-until="2027-08-17" aria-label="New publication"><span aria-hidden="true">🔥</span> NEW</span><a href="https://doi.org/10.1080/10298436.2026.2718480">Optimising routine road maintenance through spatio-temporal deep graph clustering of pavement distress</a></h3><div class="pub-authors">Yuchuan Du, Shuai Zhu, <strong>Yishun Li</strong>*, Chenglong Liu, Difei Wu, Qian Gao</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1080/10298436.2026.2718480" title="Google Scholar · 2026-11-30 · Cited by not displayed / 未显示被引次数"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">—</span></span></div><p class="a-feature"><span class="i18n-zh">按病害的时空关联聚类，划分日常养护作业区。</span><span class="i18n-en">Uses spatio-temporal distress patterns to delineate routine maintenance zones.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-aid">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Uses traffic video and domain knowledge for incident detection, description and causal reasoning." src="/images/papers/aid.webp" loading="lazy"></button><span class="a-year">2026</span></figure><div class="pub-copy"><div class="pub-journal">IET Intelligent Transport Systems</div><h3 class="pub-title"><span class="pub-new" data-new-until="2027-07-03" aria-label="New publication"><span aria-hidden="true">🔥</span> NEW</span><a href="https://doi.org/10.1049/itr2.70271">AID-VLM: The Vision-Language Model for Traffic Incident Understanding</a></h3><div class="pub-authors">Shuai Zhu, Yuchuan Du, <strong>Yishun Li</strong>*, Chenglong Liu, Jun Wan, Difei Wu</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1049/itr2.70271" title="Google Scholar · 2026-11-30 · Cited by not displayed / 未显示被引次数"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">—</span></span></div><p class="a-feature"><span class="i18n-zh">把交通视频和领域知识用于事件检测、描述与成因推演。</span><span class="i18n-en">Uses traffic video and domain knowledge for incident detection, description and causal reasoning.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-city-logistics">
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Uses crowdsourced observations from logistics vehicles to identify and track citywide pavement distress." src="/images/papers/city-logistics.webp" loading="lazy"></button><span class="a-year">2026</span></figure><div class="pub-copy"><div class="pub-journal">IEEE Transactions on Intelligent Transportation Systems</div><h3 class="pub-title"><a href="https://doi.org/10.1109/TITS.2025.3629112">City-Level Pavement Distress Inspection Using Crowdsourced Data of Logistics Vehicles</a></h3><div class="pub-authors">Chenglong Liu, Hanlin Yang, Difei Wu, <strong>Yishun Li</strong>*, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1109/tits.2025.3629112" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">2</span></span></div><p class="a-feature"><span class="i18n-zh">用物流车辆的众包巡检数据识别和跟踪城市道路病害。</span><span class="i18n-en">Uses crowdsourced observations from logistics vehicles to identify and track citywide pavement distress.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-full-section">
-<figure itemscope="" itemtype="https://schema.org/ImageObject"><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Registers structured-light point clouds using texture cues to identify full-section ruts." src="https://mdpi-res.com/applsci/applsci-15-11283/article_deploy/html/images/applsci-15-11283-g001.png" loading="lazy"></button><span class="a-year">2025</span><meta itemprop="license" content="https://creativecommons.org/licenses/by/4.0/"><meta itemprop="creditText" content="Zhu, Li, Li, Wu, Du and Gao (2025), Figure 1."><meta itemprop="isBasedOn" content="https://www.mdpi.com/2076-3417/15/20/11283#fig_body_display_applsci-15-11283-f001"></figure><div class="pub-copy"><div class="pub-journal">Applied Sciences</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app152011283">Enhanced Full-Section Pavement Rutting Detection via Structured Light and Texture-Aware Point-Cloud Registration</a></h3><div class="pub-authors">Huayong Zhu, <strong>Yishun Li</strong>*, Feng Li, Difei Wu, Yuchuan Du, Ziyue Gao</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.3390/app152011283" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">1</span></span></div><p class="a-feature"><span class="i18n-zh">利用纹理特征配准结构光点云，识别全断面车辙。</span><span class="i18n-en">Registers structured-light point clouds using texture cues to identify full-section ruts.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-unsupervised-rut">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Extracts features from structured-light point clouds for unsupervised pavement rutting detection." src="/images/papers/unsupervised-rut.webp" loading="lazy"></button><span class="a-year">2025</span></figure><div class="pub-copy"><div class="pub-journal">Automation in Construction</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2025.106235">Unsupervised pavement rutting detection using structured light and area-based deep learning</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Lunpeng Li, Shengchuan Jiang, Chenglong Liu, Zihang Weng, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1016/j.autcon.2025.106235" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">11</span></span></div><p class="a-feature"><span class="i18n-zh">从结构光点云提取路表特征，不依赖病害标签识别车辙。</span><span class="i18n-en">Extracts features from structured-light point clouds for unsupervised pavement rutting detection.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-aggregate-3d">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Combines laser scans and a vision transformer to analyze asphalt deterioration at aggregate level." src="/images/papers/aggregate-3d.webp" loading="lazy"></button><span class="a-year">2025</span></figure><div class="pub-copy"><div class="pub-journal">Automation in Construction</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2025.106380">Aggregate-level 3D analysis of asphalt pavement deterioration using laser scanning and vision transformer</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Zihang Weng, Difei Wu, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1016/j.autcon.2025.106380" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">42</span></span></div><p class="a-feature"><span class="i18n-zh">用激光扫描和视觉 Transformer 分割单颗集料，分析路面劣化。</span><span class="i18n-en">Combines laser scans and a vision transformer to analyze asphalt deterioration at aggregate level.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-test-time">
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Adapts viewpoint, foreground attention and feature statistics at inference without target-domain labels." src="/images/papers/tta-2024-method.webp" loading="lazy"></button><span class="a-year">2024</span></figure><div class="pub-copy"><div class="pub-journal">Applied Sciences</div><h3 class="pub-title"><a href="https://doi.org/10.3390/app142411974">Bridging Data Distribution Gaps: Test-Time Adaptation for Enhancing Cross-Scenario Pavement Distress Detection</a></h3><div class="pub-authors">Yushuo Hou, <strong>Yishun Li</strong>*, Mengyun Du, Lunpeng Li, Difei Wu, Jiang Yu</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.3390/app142411974" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">6</span></span></div><p class="a-feature"><span class="i18n-zh">不标注目标场景，在推理时调整视角、前景关注和特征统计。</span><span class="i18n-en">Adapts viewpoint, foreground attention and feature statistics at inference without target-domain labels.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-digital-sand-patch">
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Estimates pavement texture depth with laser surface reconstruction and simulated sand particles." src="/images/papers/digital-sand-patch.webp" loading="lazy"></button><span class="a-year">2024</span></figure><div class="pub-copy"><div class="pub-journal">Measurement</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.measurement.2024.115139">Digital sand patch: Using laser scanning and discrete element simulation for rapider pavement texture depth measurement</a></h3><div class="pub-authors">Lunpeng Li, <strong>Yishun Li</strong>*, Yuchuan Du, Chenglong Liu, Difei Wu</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1016/j.measurement.2024.115139" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">12</span></span></div><p class="a-feature"><span class="i18n-zh">用激光重建路表并模拟砂粒填充，估计路面构造深度。</span><span class="i18n-en">Estimates pavement texture depth with laser surface reconstruction and simulated sand particles.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-cross-scene">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Combines data and model transfer to adapt an existing detector to a new inspection scene." src="/images/papers/cross-scene.webp" loading="lazy"></button><span class="a-year">2021</span></figure><div class="pub-copy"><div class="pub-journal">Computer-Aided Civil and Infrastructure Engineering</div><h3 class="pub-title"><a href="https://doi.org/10.1111/mice.12674">Cross-scene pavement distress detection by a novel transfer learning framework</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Pengyu Che, Chenglong Liu, Difei Wu, Yuchuan Du</div><div class="pub-notes"><span class="i18n-zh">ESI 高被引论文</span><span class="i18n-en">ESI Highly Cited Paper</span> · <span class="pub-citations" data-citation-doi="10.1111/mice.12674" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">149</span></span></div><p class="a-feature"><span class="i18n-zh">把数据迁移和模型迁移结合起来，让已有检测器适应新场景。</span><span class="i18n-en">Combines data and model transfer to adapt an existing detector to a new inspection scene.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-subsurface">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Uses layer-specific GPR gain and phase-preserving encoding to detect subsurface distress." src="/images/papers/subsurface.webp" loading="lazy"></button><span class="a-year">2022</span></figure><div class="pub-copy"><div class="pub-journal">Automation in Construction</div><h3 class="pub-title"><a href="https://doi.org/10.1016/j.autcon.2022.104516">Deep learning-based pavement subsurface distress detection via ground penetrating radar data</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Guanghua Yue, Qian Gao, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1016/j.autcon.2022.104516" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">140</span></span></div><p class="a-feature"><span class="i18n-zh">通过雷达分层增益和保相编码，检测道路内部病害。</span><span class="i18n-en">Uses layer-specific GPR gain and phase-preserving encoding to detect subsurface distress.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-contrack">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Matches locations and distress across repeated inspections to document deterioration." src="/images/papers/contrack.webp" loading="lazy"></button><span class="a-year">2022</span></figure><div class="pub-copy"><div class="pub-journal">IEEE Transactions on Intelligent Transportation Systems</div><h3 class="pub-title"><a href="https://doi.org/10.1109/tits.2022.3201968">ConTrack Distress Dataset: A Continuous Observation for Pavement Deterioration Spatio-Temporal Analysis</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Qian Gao, Difei Wu, Feng Li, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1109/tits.2022.3201968" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">26</span></span></div><p class="a-feature"><span class="i18n-zh">用重复巡检匹配同一位置和同一病害，记录其演化。</span><span class="i18n-en">Matches locations and distress across repeated inspections to document deterioration.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-roadid">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Uses a dedicated convolutional network for multiple pavement distress types." src="/images/papers/roadid.webp" loading="lazy"></button><span class="a-year">2021</span></figure><div class="pub-copy"><div class="pub-journal">Journal of Transportation Engineering, Part B: Pavements</div><h3 class="pub-title"><a href="https://doi.org/10.1061/JPEODX.0000317">RoadID: A Dedicated Deep Convolutional Neural Network for Multipavement Distress Detection</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Yu Shen, Jing Cao, Shanchuan Yu, Yuchuan Du</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1061/jpeodx.0000317" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">38</span></span></div><p class="a-feature"><span class="i18n-zh">用专门的卷积网络统一识别多种路面病害。</span><span class="i18n-en">Uses a dedicated convolutional network for multiple pavement distress types.</span></p></div>
-</article>
-<article class="pub-a-card" id="publication-ride-comfort">
-
-<figure><button class="a-img" type="button" aria-label="Enlarge figure"><img alt="Aligns distress locations with vehicle vibration to evaluate pavement distress through ride comfort." src="/images/papers/ride-comfort.webp" loading="lazy"></button><span class="a-year">2020</span></figure><div class="pub-copy"><div class="pub-journal">International Journal of Pavement Engineering</div><h3 class="pub-title"><a href="https://doi.org/10.1080/10298436.2020.1765241">A novel evaluation method for pavement distress based on impact of ride comfort</a></h3><div class="pub-authors"><strong>Yishun Li</strong>, Chenglong Liu, Yuchuan Du, Shengchuan Jiang</div><div class="pub-notes"><span class="pub-citations" data-citation-doi="10.1080/10298436.2020.1765241" title="Google Scholar · 2026-11-30"><span class="i18n-en">Citations: </span><span class="i18n-zh">引用次数：</span><span class="pub-citation-count">43</span></span></div><p class="a-feature"><span class="i18n-zh">对齐病害位置和车辆振动，从行驶舒适性评价路面病害。</span><span class="i18n-en">Aligns distress locations with vehicle vibration to evaluate pavement distress through ride comfort.</span></p></div>
-</article>
+{% assign primary_papers = site.data.publications | where: "group", "primary" %}{% for paper in primary_papers %}{% include publication-card.html %}{% endfor %}
 </div>
 
 ## <span class="i18n-en">Selected Collaborative Papers</span><span class="i18n-zh">合作论文精选</span>
@@ -267,45 +151,30 @@ In student training, I have supervised undergraduate and graduate students who w
 
 | Year | Title | Journal | Role |
 |------|-------|---------|------|
-| 2027 | <span class="pub-new" data-new-until="2027-01-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Robust trajectory tracking for low-altitude logistics UAVs under spatiotemporal disturbances: A decoupled representation reinforcement learning approach](https://doi.org/10.1016/j.trc.2026.106104) | *Transportation Research Part C: Emerging Technologies* | 4th |
-| 2026 | <span class="pub-new" data-new-until="2027-07-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding](https://doi.org/10.18653/v1/2026.findings-acl.906) | *Findings of ACL 2026* | 4th |
-| 2026 | <span class="pub-new" data-new-until="2027-04-29" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 6th |
-| 2026 | <span class="pub-new" data-new-until="2027-02-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 4th |
-| 2026 | <span class="pub-new" data-new-until="2027-01-10" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 4th |
-| 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 8th |
-| 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 4th |
-| 2023 | Effective pavement skid resistance measurement | *CACAIE* | 4th |
-| 2023 | Traffic bottlenecks in long freeway tunnels | *TUST* (Q1) | 4th |
-| 2021 | Large-scale pavement roughness with crowdsourced data (semi-supervised) | *TRC* (Q1) | 3rd |
-| 2020 | Rapid Estimation of Road Friction for Anti-Skid Autonomous Driving | *IEEE TITS* (Q1) | 4th |
-| 2018 | Velocity Control Strategies for Automated Vehicle Comfort | *IEEE ITSM* | 3rd |
+{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" %}{% for paper in collaborative_papers %}
+| {{ paper.issue_year }} | {% include publication-new.html paper=paper %}{% if paper.doi %}[{{ paper.title_original }}](https://doi.org/{{ paper.doi }}){% else %}{{ paper.title_original }}{% endif %} | *{{ paper.venue }}* | {{ paper.role.en }} |
+{%- endfor %}
 
 </div>
 <div class="i18n-zh-block" markdown="1">
 
 | 年份 | 题目 | 期刊 | 角色 |
 |------|-------|---------|------|
-| 2027 | <span class="pub-new" data-new-until="2027-01-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Robust trajectory tracking for low-altitude logistics UAVs under spatiotemporal disturbances: A decoupled representation reinforcement learning approach](https://doi.org/10.1016/j.trc.2026.106104) | *Transportation Research Part C: Emerging Technologies* | 第4作者 |
-| 2026 | <span class="pub-new" data-new-until="2027-07-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [UniCM: A Unified Consistency Model For Efficient Multimodal Generation and Understanding](https://doi.org/10.18653/v1/2026.findings-acl.906) | *Findings of ACL 2026* | 第4作者 |
-| 2026 | <span class="pub-new" data-new-until="2027-04-29" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Vehicle skidding risk evaluation on the basis of the laterally inhomogeneous distribution of pavement friction coefficients](https://doi.org/10.26599/FRICT.2025.9441186) | *Friction* | 第6作者 |
-| 2026 | <span class="pub-new" data-new-until="2027-02-01" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Probabilistic vehicle speed prediction and reliability-based design optimization of mountainous freeway renovation using Transformer and active learning surrogates](https://doi.org/10.1016/j.aap.2026.108453) | *Accident Analysis & Prevention* | 第4作者 |
-| 2026 | <span class="pub-new" data-new-until="2027-01-10" aria-label="New publication" hidden><span aria-hidden="true">🔥</span> NEW</span> [Comparative analysis of road subsurface defect detection models using multiple GPR display formats and multi-image feature fusion networks](https://doi.org/10.1080/10298436.2025.2612216) | *International Journal of Pavement Engineering* | 第4作者 |
-| 2025 | [A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction](https://doi.org/10.1038/s41597-025-05748-5) | *Scientific Data* | 第8作者 |
-| 2024 | Advances in automatic identification of road subsurface distress using GPR (Review) | *AutoCon* | 第4作者 |
-| 2023 | Effective pavement skid resistance measurement | *CACAIE* | 第4作者 |
-| 2023 | Traffic bottlenecks in long freeway tunnels | *TUST* (Q1) | 第4作者 |
-| 2021 | Large-scale pavement roughness with crowdsourced data (semi-supervised) | *TRC* (Q1) | 第3作者 |
-| 2020 | Rapid Estimation of Road Friction for Anti-Skid Autonomous Driving | *IEEE TITS* (Q1) | 第4作者 |
-| 2018 | Velocity Control Strategies for Automated Vehicle Comfort | *IEEE ITSM* | 第3作者 |
+{%- assign collaborative_papers = site.data.publications | where: "group", "collaborative" %}{% for paper in collaborative_papers %}
+| {{ paper.issue_year }} | {% include publication-new.html paper=paper %}{% if paper.doi %}[{{ paper.title_original }}](https://doi.org/{{ paper.doi }}){% else %}{{ paper.title_original }}{% endif %} | *{{ paper.venue }}* | {{ paper.role.zh }} |
+{%- endfor %}
 
 </div>
 
 <details>
 <summary>📋 <span class="i18n-en">Chinese Journal Papers (EI / 核心)</span><span class="i18n-zh">中文期刊论文（EI / 核心）</span></summary>
 
-- **李亦舜**, 刘成龙, 曹静, 李峰, 杜豫川. 基于深度学习的路面病害检测与时空追溯方法. *长安大学学报（自然科学版）*, 2022.
-- **李亦舜**, 杜豫川, 刘成龙, 岳光华, 李峰. 基于自适应课程学习的探地雷达道路隐伏病害检测增强. *中国公路学报*, 2024.
-- 吴荻非, 刘成龙, ..., **李亦舜**. 基于车辆参数估计的振动式路面平整度检测标定方法. *中国公路学报*, 2024.
+{% assign paper = site.data.publications | where: "id", "publication-chinese-1" | first %}
+- {{ paper.citation_text }}
+{% assign paper = site.data.publications | where: "id", "publication-chinese-2" | first %}
+- {{ paper.citation_text }}
+{% assign paper = site.data.publications | where: "id", "publication-chinese-3" | first %}
+- {{ paper.citation_text }}
 
 </details>
 
@@ -318,7 +187,7 @@ In student training, I have supervised undergraduate and graduate students who w
 <script>
 (function () {
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
- for(const tag of document.querySelectorAll('.pub-new[data-new-until]')) tag.hidden=today>=tag.dataset.newUntil;
+ for(const tag of document.querySelectorAll('.pub-new[data-online-date]')) { const start=Date.parse(tag.dataset.onlineDate+'T00:00:00Z'); const age=(Date.parse(today+'T00:00:00Z')-start)/86400000; tag.hidden=!(age>=0 && age<180); }
 }());
 </script>
 <script>

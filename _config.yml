@@ -153,3 +153,10 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+# Maintenance documents are not public pages.
+exclude:
+  - AGENTS.md
+  - CONTENT_GUIDE.md
+  - docs
+  - scripts
