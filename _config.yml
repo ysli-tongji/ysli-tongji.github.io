@@ -160,3 +160,8 @@ exclude:
   - CONTENT_GUIDE.md
   - docs
   - scripts
+  - vendor
+  - .bundle
+  - Gemfile
+  - Gemfile.lock
+  - README.md
