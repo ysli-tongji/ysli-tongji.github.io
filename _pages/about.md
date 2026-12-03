@@ -163,8 +163,6 @@ redirect_from:
 
 ---
 
-{% include students.html %}
-
 <h1 id="-awards--honors">🏅 <span class="i18n-en">Awards &amp; Honors</span><span class="i18n-zh">奖项与荣誉</span></h1>
 
 
@@ -297,6 +295,8 @@ redirect_from:
 
 ---
 
+{% include students.html %}
+
 <h1 id="-education">🎓 <span class="i18n-en">Education</span><span class="i18n-zh">教育经历</span></h1>
 
 <div class="i18n-en-block" markdown="1">
@@ -329,25 +329,6 @@ redirect_from:
 
 {% for entry in site.data.service %}{% assign term = entry.start_year | append: "–" | append: entry.end_year %}
 - {{ entry.display.zh | replace: "__TERM__", term }}
-{%- endfor %}
-
-</div>
-
----
-
-<h1 id="-media-coverage">📰 <span class="i18n-en">Media Coverage</span><span class="i18n-zh">媒体报道</span></h1>
-
-<div class="i18n-en-block" markdown="1">
-
-{% for entry in site.data.media %}
-- {{ entry.display.en | replace: "__DATE__", entry.date }}
-{%- endfor %}
-
-</div>
-<div class="i18n-zh-block" markdown="1">
-
-{% for entry in site.data.media %}
-- {{ entry.display.zh | replace: "__DATE__", entry.date }}
 {%- endfor %}
 
 </div>

@@ -12,11 +12,6 @@ main:
     title_zh: "论文"
     url: "/#-publications"
 
-  - title: "Students"
-    title_zh: "学生与指导"
-    url: "/#students"
-    requires_students: true
-
   - title: "Awards & Honors"
     title_zh: "奖项"
     url: "/#-awards--honors"
@@ -24,6 +19,11 @@ main:
   - title: "Patents"
     title_zh: "专利"
     url: "/#-patents"
+
+  - title: "Students"
+    title_zh: "学生与指导"
+    url: "/#students"
+    requires_students: true
 
   - title: "Education"
     title_zh: "教育经历"
