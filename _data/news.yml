@@ -1,3 +1,10 @@
+- id: news-feedback-cot-accepted
+  event_date: '2026-11-20'
+  featured: false
+  related_ids: []
+  text:
+    zh: '*2026.11.20* &nbsp; 通讯作者论文《Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models》获 *Transportation Research Part C* 接收。'
+    en: '*2026.11.20* &nbsp; Our paper “Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models” was accepted by *Transportation Research Part C*. Yishun Li is the corresponding author.'
 - id: news-esi-2026
   event_date: 2026-05
   featured: true
