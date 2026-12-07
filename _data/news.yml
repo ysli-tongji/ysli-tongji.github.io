@@ -1,10 +1,22 @@
 - id: news-feedback-cot-accepted
   event_date: '2026-11-20'
-  featured: false
+  featured: true
+  highlight: true
   related_ids: []
-  text:
-    zh: '*2026.11.20* &nbsp; 通讯作者论文《Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models》获 *Transportation Research Part C* 接收。'
-    en: '*2026.11.20* &nbsp; Our paper “Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models” was accepted by *Transportation Research Part C*. Yishun Li is the corresponding author.'
+  translations:
+    zh:
+      date_label: '2026.11.20'
+      tag: 论文接收 · 数据集已发布
+      title: 交通事件检测论文获 Transportation Research Part C 接收
+      body: '视觉语言模型交通事件检测论文（李亦舜为通讯作者）获 <em>Transportation Research Part C</em> 接收。论文配套数据集已在科学数据银行发布。'
+    en:
+      date_label: Nov 20, 2026
+      tag: Paper accepted · Dataset available
+      title: Traffic incident detection paper accepted by Transportation Research Part C
+      body: 'Our paper on traffic incident detection with vision-language models was accepted by <em>Transportation Research Part C</em>, with Yishun Li as corresponding author. The accompanying dataset is available on Science Data Bank.'
+  links:
+    - label: 数据集 / Dataset · Science Data Bank
+      url: https://www.scidb.cn/s/j6Fbau
 - id: news-esi-2026
   event_date: 2026-05
   featured: true
