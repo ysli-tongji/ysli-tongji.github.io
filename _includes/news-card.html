@@ -4,8 +4,9 @@
       <span class="news-card__tag">{{ item.translations[include.lang].tag }}</span>
     </div>
     <h2>{{ item.translations[include.lang].title }}</h2>
-    <p>{{ item.translations[include.lang].body }}</p>
+    <div class="news-excerpt" tabindex="0"><p>{{ item.translations[include.lang].body }}</p></div>
+    <button class="news-expand" type="button" aria-expanded="false" hidden>{% if include.lang == 'zh' %}展开{% else %}Read more{% endif %}</button>
     <div class="news-card__links">
-      {% for link in item.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+      {% for link in item.links %}<a href="{{ link.url }}">{% assign labels = link.label | split: ' / ' %}{% if labels.size == 2 and include.lang == 'en' %}{{ labels[1] }}{% else %}{{ labels[0] }}{% endif %}</a>{% endfor %}
     </div>
   </article>
