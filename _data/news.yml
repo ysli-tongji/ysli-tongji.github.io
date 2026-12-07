@@ -21,7 +21,7 @@
   event_date: '2026-11-20'
   featured: true
   highlight: true
-  related_ids: []
+  related_ids: [publication-feedback-cot]
   translations:
     zh:
       date_label: '2026.11.20'

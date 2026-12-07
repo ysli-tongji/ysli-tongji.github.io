@@ -1,3 +1,23 @@
+- id: publication-feedback-cot
+  group: primary
+  status: accepted
+  accepted_date: '2026-11-20'
+  issue_year: null
+  online_date: null
+  figure: null
+  doi: 10.1016/j.trc.2026.106187
+  venue: Transportation Research Part C
+  title_original: Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models
+  authors:
+    - {name: Jun Wan}
+    - {name: Chenglong Liu}
+    - {name: Yishun Li, highlight: true, corresponding: true}
+    - {name: Shuai Zhu}
+    - {name: Difei Wu}
+    - {name: Yuchuan Du}
+  summary:
+    zh: 结合迭代自反馈训练与分阶段置信度筛选，减少视觉语言模型在交通事件判断中的推理错误。
+    en: Combines iterative self-feedback training with confidence-guided inference for traffic incident detection.
 - id: publication-hyperspectral
   group: primary
   title_original: Spectral-texture coupled deep learning framework for pavement skid
