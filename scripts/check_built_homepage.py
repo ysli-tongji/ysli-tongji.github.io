@@ -26,7 +26,9 @@ def check(page, data_root=ROOT/'_data'):
   assert p.get('group') in ['primary','collaborative','chinese'],p['id']
   assert p.get('title_original') or p.get('citation_text'),p['id']+': missing title'
   if p['group']=='primary':
-   for key in ['doi','venue','issue_year','authors','figure','summary']:assert p.get(key),p['id']+': missing '+key
+   required = ['doi','venue','authors','summary']
+   required += ['accepted_date'] if p.get('status') == 'accepted' else ['issue_year','figure']
+   for key in required:assert p.get(key),p['id']+': missing '+key
  for s in data['students']:
   assert s.get('status') in ['current','alumni'],s['id']
   if s.get('visible'):
