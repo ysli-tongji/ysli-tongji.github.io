@@ -4,7 +4,9 @@
   accepted_date: '2026-11-20'
   issue_year: null
   online_date: null
-  figure: null
+  figure:
+    src: /images/papers/feedback-cot-schematic.webp
+    alt: 'Schematic based on Figure 4: self-feedback training and confidence-guided inference.'
   doi: 10.1016/j.trc.2026.106187
   venue: Transportation Research Part C
   title_original: Feedback-Augmented iterative Chain-of-Thought for Reliability-Aware traffic incident detection with Vision-Language models
