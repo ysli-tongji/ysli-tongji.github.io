@@ -1,3 +1,22 @@
+- id: news-gpr-dataset-2026
+  event_date: '2026-12-02'
+  featured: true
+  highlight: true
+  related_ids: []
+  translations:
+    zh:
+      date_label: '2026.12.02'
+      tag: 数据集发布
+      title: 道路地下病害探地雷达数据集已公开
+      body: '数据集包含 5,713 组探地雷达数值波形切片和 7,569 个标注框，涵盖疏松、不均匀沉降、富水、空洞和裂缝。数据包提供幅值矩阵、YOLO 与 Pascal VOC 标注，以及读取和可视化脚本。欢迎使用并引用。'
+    en:
+      date_label: Dec 2, 2026
+      tag: Dataset release
+      title: Ground-penetrating radar dataset for road subsurface distress detection
+      body: 'The dataset contains 5,713 numerical GPR waveform slices and 7,569 bounding boxes covering looseness, uneven settlement, water-rich regions, voids, and cracks. It includes amplitude matrices, YOLO and Pascal VOC annotations, and loading and visualization scripts. We welcome researchers to use and cite the dataset.'
+  links:
+    - label: 下载与引用 / Download and cite
+      url: https://doi.org/10.57760/sciencedb.01ciz
 - id: news-feedback-cot-accepted
   event_date: '2026-11-20'
   featured: true
