@@ -73,7 +73,7 @@
   doi: 10.1080/10298436.2026.2718480
   issue_year: '2026'
   venue: International Journal of Pavement Engineering
-  online_date: null
+  online_date: '2026-08-17'
   review_status: pending
   figure:
     src: /images/papers/maintenance-graph.webp
@@ -118,7 +118,7 @@
   doi: 10.1049/itr2.70271
   issue_year: '2026'
   venue: IET Intelligent Transport Systems
-  online_date: null
+  online_date: '2026-07-03'
   review_status: pending
   figure:
     src: /images/papers/aid.webp
@@ -166,7 +166,7 @@
   doi: 10.1109/TITS.2025.3629112
   issue_year: '2026'
   venue: IEEE Transactions on Intelligent Transportation Systems
-  online_date: null
+  online_date: '2025-11-18'
   review_status: pending
   figure:
     src: /images/papers/city-logistics.webp
@@ -704,7 +704,7 @@
   role:
     en: 4th
     zh: 第4作者
-  online_date: null
+  online_date: '2026-02-16'
   review_status: pending
 - id: publication-collaborative-5
   group: collaborative
@@ -716,7 +716,7 @@
   role:
     en: 4th
     zh: 第4作者
-  online_date: null
+  online_date: '2026-01-10'
   review_status: pending
 - id: publication-collaborative-6
   group: collaborative
