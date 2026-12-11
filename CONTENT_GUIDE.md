@@ -38,7 +38,7 @@
 - collaborative：题名、DOI（未知可空）、期刊、年份、role.en/zh；不必提供配图。
 - chinese：历史兼容citation_text保存Markdown书目；后续需按完整来源补齐，不把省略作者当完整名单。
 - 目前不是依靠selected开关控制精选；group决定展示分区。新增到数据后会进入相应分区。
-- online_date只有精确到日才用于NEW，格式YYYY-MM-DD；上线日起180天内显示，未来日期和未知日期不显示。不可据旧NEW截止日推断日期。
+- online_date只有精确到日才用于NEW，格式YYYY-MM-DD；上线日起365 天内显示，未来日期和未知日期不显示。不可据旧NEW截止日推断日期。
 - citation包含count、source、as_of；未知count为null，页面隐藏引用项。来源与日期保留在数据，不在正文增加核对说明。
 - notes_inline仅兼容已有行内标记，不加入布局代码。图片放images/papers，figure.src与实际文件对应。
 

@@ -178,7 +178,7 @@ redirect_from:
 <script>
 (function () {
  const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
- for(const tag of document.querySelectorAll('.pub-new[data-online-date]')) { const start=Date.parse(tag.dataset.onlineDate+'T00:00:00Z'); const age=(Date.parse(today+'T00:00:00Z')-start)/86400000; tag.hidden=!(age>=0 && age<180); }
+ for(const tag of document.querySelectorAll('.pub-new[data-online-date]')) { const start=Date.parse(tag.dataset.onlineDate+'T00:00:00Z'); const age=(Date.parse(today+'T00:00:00Z')-start)/86400000; tag.hidden=!(age>=0 && age<365); }
 }());
 </script>
 <script>
