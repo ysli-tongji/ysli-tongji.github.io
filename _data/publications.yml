@@ -1,9 +1,11 @@
 - id: publication-feedback-cot
   group: primary
-  status: accepted
+  status: online
   accepted_date: '2026-11-20'
-  issue_year: null
-  online_date: null
+  issue_year: 2027
+  volume: '196'
+  article_number: '106187'
+  online_date: '2026-12-07'
   figure:
     src: /images/papers/feedback-cot-schematic.webp
     alt: 'Schematic based on Figure 4: self-feedback training and confidence-guided inference.'
