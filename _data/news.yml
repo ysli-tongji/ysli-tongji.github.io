@@ -95,6 +95,20 @@
   links:
   - label: ACL Anthology
     url: https://aclanthology.org/2026.findings-acl.906/
+- id: news-icisti-2026
+  event_date: '2026-11'
+  featured: false
+  related_ids: []
+  text:
+    en: '*2026.11* &nbsp;🏆 A joint team from Tongji University and Chang’an University, co-advised by Yishun Li and Yuchuan Du, won **First Prize** at the 5th International Competition for Intelligent Simulation of Transport Infrastructure for its work on complete pavement observation and closed-loop UAV road inspection in dynamic traffic environments. [Competition report](https://mp.weixin.qq.com/s/3iGZ9lW1LoMe1EOwf1q0pg)'
+    zh: '*2026.11* &nbsp;🏆 李亦舜、杜豫川老师共同指导的同济大学与长安大学联合团队，凭借动态交通环境下路面完整观测与无人机闭环道路巡检研究成果，获第五届国际交通基础设施智能仿真大赛**一等奖**。[赛事报道](https://mp.weixin.qq.com/s/3iGZ9lW1LoMe1EOwf1q0pg)'
+- id: news-shanghai-transport-competition-2026
+  event_date: '2026-11'
+  featured: false
+  related_ids: []
+  text:
+    en: '*2026.11* &nbsp;🏆 A student team co-advised by Yishun Li and Yuchuan Du won **First Prize** in the sixth edition of Shanghai’s “电科智能杯” university student competition in transportation science and technology for its method of assessing post-disaster emergency road network functionality using UAV imagery.'
+    zh: '*2026.11* &nbsp;🏆 李亦舜、杜豫川老师共同指导的学生团队凭借作品《基于无人机影像的灾后应急路网功能评估方法》，获“电科智能杯”第六届上海市大学生交通运输科技大赛**一等奖**。'
 - id: news-update-1
   event_date: 2025-10
   featured: false
